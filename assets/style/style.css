@@ -5,10 +5,7 @@
     --v_red: #9C5441;
     --v_blue: #7E95A1;
     --v_purple: #867699;
-    --v_fuchsia: #D676AF;
     --v_green: #7A9C8D;
-    --v_yellow: #D1B47C;
-    --v_orange: #D89774;
     /* background */
     --v_n3_blue: #383850;
     --v_grey: #1A1A1A;
@@ -47,17 +44,51 @@
 
 /* layout definition */
 body {
-    background-color: var(--v_lightGrey);
-    background-attachment: fixed, fixed;
-    background-image: url("../img/basic/nolja_nugget.png"), url("../img/basic/background.png");
-    background-position: bottom 45px right 30px, center;
-    background-repeat: no-repeat, no-repeat;
-    background-size: 15%, cover;
+    background-color: var(--v_grey);
     display: flex;
     flex-direction: column;
     height: 100vh;
     margin: 0 auto;
     min-height: 100vh;
+}
+
+/* mesh background decorator */
+body::before {
+    background-color: var(--v_grey);
+    background-image:
+        radial-gradient(circle at 5% 95%, rgb(from var(--v_blue) r g b / 35%) 0%, transparent 15%),
+        radial-gradient(circle at 15% 20%, rgb(from var(--v_n3_blue) r g b / 90%) 0%, transparent 55%),
+        radial-gradient(circle at 55% 45%, rgb(from var(--v_purple) r g b / 35%) 0%, transparent 60%),
+        radial-gradient(circle at 85% 80%, rgb(from var(--v_n3_blue) r g b / 50%) 0%, transparent 55%),
+        radial-gradient(circle at 100% 15%, rgb(from var(--v_blue) r g b / 35%) 0%, transparent 20%);
+    content: "";
+    inset: 0;
+    pointer-events: none;
+    position: fixed;
+    z-index: -3;
+}
+
+/* grid decorator */
+body::after {
+    background-image:
+        repeating-linear-gradient(to right, var(--v_silver) 0px 1px, transparent 1px 50px),
+        repeating-linear-gradient(to bottom, var(--v_silver) 0px 1px, transparent 1px 50px);
+    content: "";
+    inset: -100%;
+    opacity: 0.08;
+    position: fixed;
+    pointer-events: none;
+    rotate: -45deg;
+    z-index: -2;
+}
+
+/* nugget decorator */
+#nolja_nugget_bg {
+    bottom: 45px;
+    position: fixed;
+    right: 30px;
+    width: 15%;
+    z-index: -1;
 }
 
 #layout {
@@ -126,6 +157,7 @@ body {
 }
 
 #note {
+    border-top-right-radius: 15px;
     display: flex;
     flex: 7 7;
     flex-direction: column;
@@ -297,7 +329,7 @@ body {
 }
 
 .navbar.selected, #settings>.selected {
-    background: var(--v_red) !important;
+    background: var(--v_n3_blue) !important;
 }
 
 .navbar>.icon.selected {
@@ -321,7 +353,7 @@ body {
 
 ::-webkit-scrollbar-thumb {
     /* Handle */
-    background: var(--v_red);
+    background: var(--v_n3_blue);
     border-radius: 0px 10px 10px 0px;
 }
 
@@ -331,16 +363,12 @@ body {
 }
 
 /* links */
-a:link {
+a:link, a:link:active, a:visited:active {
     color: var(--v_blue);
 }
 
 a:visited {
-    color: var(--v_red);
-}
-
-a:link:active, a:visited:active {
-    color: var(--v_fuchsia);
+    color: var(--v_purple);
 }
 
 /* titles */
@@ -355,8 +383,8 @@ h2 {
 }
 
 h3 {
-    border-color: var(--v_red);
-    color: var(--v_red);
+    border-color: var(--v_blue);
+    color: var(--v_blue);
 }
 
 h4 {
@@ -374,46 +402,25 @@ h4 {
     flex: 1;
 }
 
-/* practice module */
-.mark, .success {
+/* text highligts */
+.mark {
+    color: var(--v_blue);
+}
+
+.mark_st {
+    color: var(--v_green);
+}
+
+.mark_nd {
+    color: var(--v_purple);
+}
+
+.success {
     color: var(--v_green);
 }
 
 .fail {
     color: var(--v_red);
-}
-
-.mark {
-    font-weight: bold;
-}
-
-/* text highligts */
-.mark_red {
-    color: var(--v_red);
-}
-
-.mark_blue {
-    color: var(--v_blue);
-}
-
-.mark_fuchsia {
-    color: var(--v_fuchsia);
-}
-
-.mark_green {
-    color: var(--v_green);
-}
-
-.mark_purple {
-    color: var(--v_purple);
-}
-
-.mark_yellow {
-    color: var(--v_yellow);
-}
-
-.mark_orange {
-    color: var(--v_orange);
 }
 
 /* dialogue */
@@ -510,7 +517,7 @@ option:last-of-type {
 }
 
 option:checked {
-    background: var(--v_red) !important;
+    background: var(--v_n3_blue) !important;
     cursor: not-allowed;
     pointer-events: none;
 }
