@@ -1,7 +1,8 @@
+# 2.0.2
+- `FIXES``SPOTIFY` iFrame instantiation prevents displaying the playlist loading message
+
 # 2.0.1
 - General style revamp
-
-# 2.0.0
 - Reorganize Cambridge level structure (A, B, C) to classic block structure (Vocabulary, Grammar, Reading) with updated menu icons (#2)
 - `[v1.1.1] KNOWN ISSUE``SPOTIFY` iFrame instantiation prevents displaying the playlist loading message
 
