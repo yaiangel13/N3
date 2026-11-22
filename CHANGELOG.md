@@ -1,4 +1,4 @@
-# 2.1.1
+# 2.1.2
 - `FILE MODULE` added beta version alongside the beta user manual (#13)
 
 # 2.0.2
