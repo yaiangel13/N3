@@ -2,6 +2,7 @@
 const gDEFAULT_TITLE = 'N3 ~ Nolja Nugget Notes';
 
 //ATTRIBUTES
+const gATTR_BETA = 'beta';
 const gATTR_DISABLED = 'disabled';
 const gATTR_NAV = 'nav';
 const gATTR_MD = 'md'; //markdown file, process with vQuery.processMD() call
@@ -36,7 +37,7 @@ gMenu = {
                 {id: 'code_of_conduct', title: 'Code of conduct and terms of use', attributes: [gATTR_MD], issues: [
                     {file: 'CODE_OF_CONDUCT'}
                 ]},
-                {id: 'user_manual', title: 'User manual', attributes: [gATTR_DISABLED, gATTR_FILE]},
+                {id: 'user_manual', title: 'User manual', attributes: [gATTR_BETA, gATTR_FILE], issues: [{file: 'N3_User_Manual'}]},
                 {id: 'settings', title: 'Settings', attributes: [gATTR_DISABLED]},
             ]
         },

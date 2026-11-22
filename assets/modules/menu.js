@@ -279,8 +279,24 @@ loadContentEvent = function (pEvent) {
             //call practice module
             break;
         case gATTR_FILE:
+            loadIssueSelector([{
+                title: pEvent.currentTarget.innerHTML,
+                type: vContext,
+                file: vIssues[0].file
+            }], vTriggerID, gDeepLevel);
+            //TODO: change file processing after beta file module beta ended
             //call file process module
-            break;
+            $v('#note').css('visibility','visible');
+            $v($v().MAIN_NOTE_NODE).innerHTML('\
+                <div id="main-content">\
+                    <h2>File Module <span class="beta"></span></h2>\
+                    <p>The File module is currently in beta</p>\
+                    <p>The requested file will open in a new tab - please allow pop-up windows</p>\
+                </div>\
+            ');
+            $v($v().MAIN_NOTE_NODE).addWatermark();
+            window.open('./' + vIssues[0].file + '.pdf', '_blank', 'noopener,noreferrer');
+            return;
         case gATTR_NAV:
         default:
             //nothing extra to do, just load content
@@ -337,6 +353,9 @@ parseLevelMenu = function () {
                 if (pNav.attributes != undefined && pNav.attributes.length != 0) {
                     pNav.attributes.forEach(pAttribute => {
                         switch (pAttribute) {
+                            case gATTR_BETA:
+                                $v('#aside>#' + vNavID).addClass('beta');
+                                break;
                             case gATTR_DISABLED:
                                 $v('#aside>#' + vNavID).addClass('disabled');
                                 break;
