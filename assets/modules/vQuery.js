@@ -1,7 +1,7 @@
 //vanilla JS framework based on JQuery
 //vQuery constructor
 _vQuery = function (pSelector) {
-	this.vQuery = '1.4.8';
+	this.vQuery = '1.4.9';
 	this.projectName = document.getElementsByTagName('title')[0].innerHTML;
 	this.selector = pSelector;
 
@@ -32,6 +32,8 @@ _vQuery.prototype.addWatermark = function () {
 	});
 
 	$v(this.MAIN_NOTE_NODE).appendChilds(vWatermarkElement);
+
+	return this;
 }
 
 _vQuery.prototype.getValueOrDefault = function (pValue, pDefaultValue) {
@@ -311,6 +313,7 @@ _vQuery.prototype.toggleVisibility = function () {
     var vVisibility = this.css('visibility');
     vVisibility = (vVisibility == '') ? 'hidden' : vVisibility;
     this.css('visibility', (vVisibility == 'hidden') ? 'visible' : 'hidden');
+	return this;
 }
 
 _vQuery.prototype.toggleSelected = function () {
@@ -318,6 +321,7 @@ _vQuery.prototype.toggleSelected = function () {
 
     var vIsSelected = this.hasClass('selected');
     (vIsSelected) ? this.removeClass('selected') : this.addClass('selected');
+	return this;
 }
 
 _vQuery.prototype.clearModals = function (pSelfTrigger, pSelfModal) {
@@ -349,6 +353,8 @@ _vQuery.prototype.clearModals = function (pSelfTrigger, pSelfModal) {
 			modal.style['visibility'] = 'hidden';
 		}
 	});
+
+	return this;
 }
 
 _vQuery.prototype.searchValue = function (pValue = null) {
@@ -369,6 +375,8 @@ _vQuery.prototype.cleanMDBreakLines = function () {
     //remove previous br in case we parse it
     if ($v(this.MAIN_NOTE_NODE).nodes[0].lastElementChild  != null && $v(this.MAIN_NOTE_NODE).nodes[0].lastElementChild.tagName == 'BR')
         $v(this.MAIN_NOTE_NODE).nodes[0].lastElementChild.remove();
+
+	return this;
 }
 
 _vQuery.prototype.checkMDBlockParent = function (pMD, pParentTag, pSelector) {
@@ -378,6 +386,8 @@ _vQuery.prototype.checkMDBlockParent = function (pMD, pParentTag, pSelector) {
         pMD.vTagToAppend = pMD.vTagToOpen;
         pMD.vTagToOpen = null;
     }
+
+	return this;
 }
 
 _vQuery.prototype.parseMDLine = function (pLine) {
@@ -560,6 +570,8 @@ _vQuery.prototype.getProjectBuildVersion = function(pDecorator = 'v') {
     }).catch((pResponse) => {
 		console.log(pResponse.message);
 	});
+
+	return this;
 }
 
 //vQuery global object initiator
