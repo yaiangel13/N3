@@ -6,7 +6,10 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Personal Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'personal'},
             {title: 'Possessives Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'possessives'},
             {title: 'Demostrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demostrative'},
-            {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'}
+            {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'},
+            {title: 'Quantifiers Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quantifiers'},
+            {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},
+            {title: 'Relative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'relative'}
         ]},
         {id: 'articles', title: 'Articles', issues: [
             {title: 'Definite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'definite'},
@@ -16,11 +19,13 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Basic Nouns', type: gMENU_MODULE.cATTR_NOTE, file: 'nouns'},
             {title: 'Proper Nouns', type: gMENU_MODULE.cATTR_NOTE, file: 'proper'},
             {title: 'Countable and Uncontable Nouns', type: gMENU_MODULE.cATTR_NOTE, file: 'countable'},
-            {title: 'Quantifiers', type: gMENU_MODULE.cATTR_NOTE, file: 'quantifiers'},
             {title: 'There Be', type: gMENU_MODULE.cATTR_NOTE, file: 'there_be'}
         ]},
         {id: 'adjectives', title: 'Adjectives', issues: [
             {title: 'Adjectives', type: gMENU_MODULE.cATTR_NOTE, file: 'adjectives'}
+        ]},
+        {id: 'adverbs', title: 'Adverbs', issues: [
+            {title: 'Adverbs', type: gMENU_MODULE.cATTR_NOTE, file: 'adverbs'}
         ]},
         {id: 'preposition', title: 'Prepositions', issues: [
             {title: 'Basic Prepositions', type: gMENU_MODULE.cATTR_NOTE, file: 'basic'},
@@ -31,6 +36,9 @@ gMENU_MODULE.gMENU.levels.push({
         {id: 'sentence_structure', title: 'Sentence Structure', issues: [
             {title: 'Constructing sentences', type: gMENU_MODULE.cATTR_NOTE, file: 'constructing'},
             {title: 'Imperative Sentences', type: gMENU_MODULE.cATTR_NOTE, file: 'imperative'}
+        ]},
+        {id: 'conjunctions', title: 'Conjunctions', issues: [
+            {title: 'Conjunctions', type: gMENU_MODULE.cATTR_NOTE, file: 'conjunctions'}
         ]},
         {id: 'verbs', title: 'Verbs', issues: [
             {title: 'Verbs', type: gMENU_MODULE.cATTR_NOTE, file: 'basic'},
