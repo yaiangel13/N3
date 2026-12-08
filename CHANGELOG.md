@@ -1,4 +1,4 @@
-# 2.1.3
+# 2.1.4
 - `CORE` Code update, refactoring, and standardization (#2)
 - `FILE MODULE` Added beta version alongside the beta user manual (#13)
 - `VQUERY 1.4.9` Minor fixes for chaining functions (#2)
