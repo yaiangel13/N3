@@ -1,8 +1,14 @@
-const gNOLJA_NUGGET_MODAL = '#n3_helper_wrapper';
-const gNOLJA_NUGGET_MODAL_TRIGGER = '#support';
-
-$v(gNOLJA_NUGGET_MODAL_TRIGGER).addEvent('click', (pEvent) => {
-    $v('#settings .selected').clearModals(gNOLJA_NUGGET_MODAL_TRIGGER, gNOLJA_NUGGET_MODAL);
-    $v(gNOLJA_NUGGET_MODAL).toggleVisibility();
-    $v(gNOLJA_NUGGET_MODAL_TRIGGER).toggleSelected();
-});
+let gNOLJA_NUGGET = {
+    //CONSTANTS
+    cMODAL_WINDOW: '#n3_helper_wrapper',
+    cMODAL_TRIGGER: '#support',
+    
+    //functions
+    addEventModalWindow: function () {
+        $v(this.cMODAL_TRIGGER).addEvent('click', (pEvent) => {
+            $v('#settings .selected').clearModals(this.cMODAL_TRIGGER, this.cMODAL_WINDOW);
+            $v(this.cMODAL_WINDOW).toggleVisibility();
+            $v(this.cMODAL_TRIGGER).toggleSelected();
+        });
+    }
+}
