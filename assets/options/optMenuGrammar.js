@@ -8,8 +8,8 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Demostrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demostrative'},
             {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'},
             {title: 'Quantifiers Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quantifiers'},
-            {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},
-            {title: 'Relative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'relative'}
+            {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'}//,
+           // {title: 'Relative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'relative'}
         ]},
         {id: 'articles', title: 'Articles', issues: [
             {title: 'Definite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'definite'},

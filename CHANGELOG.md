@@ -1,4 +1,5 @@
-# 2.1.5
+# 2.1.6
+- `CONTENT` `GRAMMAR` Added adverbs, conjunctions and indefinite pronouns (#1)
 - `MENU MODULE` Fix swapped menu content and reorganize menu entries (#1) (#2)
 - `CORE` Code update, refactoring, and standardization (#2)
 - `FILE MODULE` Added beta version alongside the beta user manual (#13)
@@ -22,6 +23,6 @@
 # 0.2.15
 - `CORE` Webapp layout and style definition (#3)
 - `MENU MODULE` Menu structure definition and functionality (#3)
-- `CONTENT` Migrated content from K-NOTES (#6) - `Level A` Pronouns, articles, prepositions, nouns, adjectives, verbs, sentence structure, present verbs, numbers, date, time, christmas vocabulary, reading
+- `CONTENT` Migrated content from K-NOTES (#6) - `LEVEL A` Pronouns, articles, prepositions, nouns, adjectives, verbs, sentence structure, present verbs, numbers, date, time, christmas vocabulary, reading
 - `VQUERY 1.4.8` Custom JS framework integration  (#3)
 - `SPOTIFY` iFrame API v1 integration (#5)
