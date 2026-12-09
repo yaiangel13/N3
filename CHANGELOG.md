@@ -1,5 +1,5 @@
-# 2.1.6
-- `CONTENT` `GRAMMAR` Added adverbs, conjunctions and indefinite pronouns (#1)
+# 2.1.7
+- `CONTENT` `GRAMMAR` Added adverbs, conjunctions, indefinite pronouns, relative pronouns and comparative & superlative (#1)
 - `MENU MODULE` Fix swapped menu content and reorganize menu entries (#1) (#2)
 - `CORE` Code update, refactoring, and standardization (#2)
 - `FILE MODULE` Added beta version alongside the beta user manual (#13)

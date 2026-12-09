@@ -8,8 +8,8 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Demostrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demostrative'},
             {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'},
             {title: 'Quantifiers Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quantifiers'},
-            {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'}//,
-           // {title: 'Relative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'relative'}
+            {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},
+            {title: 'Relative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'relative'}
         ]},
         {id: 'articles', title: 'Articles', issues: [
             {title: 'Definite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'definite'},
@@ -39,6 +39,13 @@ gMENU_MODULE.gMENU.levels.push({
         ]},
         {id: 'conjunctions', title: 'Conjunctions', issues: [
             {title: 'Conjunctions', type: gMENU_MODULE.cATTR_NOTE, file: 'conjunctions'}
+        ]},
+        {id: 'compara_superla', title: 'Comparative & Superlative', issues: [
+            {title: 'Comparative & superlative', type: gMENU_MODULE.cATTR_NOTE, file: 'compara_superla'},
+            {title: 'Adjetives ending -ed / -ing', type: gMENU_MODULE.cATTR_NOTE, file: 'adj_ending'},
+            {title: 'Intensifiers and mitigators', type: gMENU_MODULE.cATTR_NOTE, file: 'intensifiers'},
+            {title: 'Comparative adverbs', type: gMENU_MODULE.cATTR_NOTE, file: 'compartive_adv'},
+            {title: 'Like vs as', type: gMENU_MODULE.cATTR_NOTE, file: 'like_as'}
         ]},
         {id: 'verbs', title: 'Verbs', issues: [
             {title: 'Verbs', type: gMENU_MODULE.cATTR_NOTE, file: 'basic'},
