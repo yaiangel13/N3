@@ -61,6 +61,11 @@ gMENU_MODULE.gMENU.levels.push({
         ]},
         {id: 'gerund_infinitive', title: 'Gerund and Infinitive', issues: [
             {title: 'Gerund and Infinitive', type: gMENU_MODULE.cATTR_NOTE, file: 'gerund_infinitive'}
+        ]},
+        {id: 'questions', title: 'Questions', issues: [
+            {title: 'Constructing Questions', type: gMENU_MODULE.cATTR_NOTE, file: 'constructing_questions'},
+            {title: 'Question tags', type: gMENU_MODULE.cATTR_NOTE, file: 'question_tags'},
+            {title: 'What vs Which', type: gMENU_MODULE.cATTR_NOTE, file: 'what_which'}
         ]}
     ]
 });
