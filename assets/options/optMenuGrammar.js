@@ -58,6 +58,9 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Present Simple', type: gMENU_MODULE.cATTR_NOTE, file: 'simple'},
             {title: 'Present Continuous', type: gMENU_MODULE.cATTR_NOTE, file: 'continuous'},
             {title: 'Continuous Verb Tenses', type: gMENU_MODULE.cATTR_NOTE, file: 'tenses'}
+        ]},
+        {id: 'gerund_infinitive', title: 'Gerund and Infinitive', issues: [
+            {title: 'Gerund and Infinitive', type: gMENU_MODULE.cATTR_NOTE, file: 'gerund_infinitive'}
         ]}
     ]
 });
