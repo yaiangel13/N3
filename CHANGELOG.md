@@ -1,6 +1,6 @@
-# 2.1.10
-- `CONTENT` `GRAMMAR` Added adverbs, conjunctions, indefinite pronouns, relative pronouns, comparative & superlative, gerund & infinitive, questions 
-and past verbs (#1)
+# 2.1.11
+- `CONTENT` `GRAMMAR` Added adverbs, conjunctions, indefinite pronouns, relative pronouns, comparative & superlative, gerund & infinitive, questions, 
+past verbs and future verbs (#1)
 - `MENU MODULE` Fix swapped menu content and reorganize menu entries (#1) (#2)
 - `CORE` Code update, refactoring, and standardization (#2)
 - `FILE MODULE` Added beta version alongside the beta user manual (#13)

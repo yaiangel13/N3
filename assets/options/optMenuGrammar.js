@@ -71,6 +71,10 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Past Simple', type: gMENU_MODULE.cATTR_NOTE, file: 'simple'},
             {title: 'Past Continuous', type: gMENU_MODULE.cATTR_NOTE, file: 'continuous'},
             {title: 'Used to', type: gMENU_MODULE.cATTR_NOTE, file: 'used_to'}
+        ]},
+        {id: 'future', title: 'Verbs Tenses: Future', issues: [
+            {title: 'Future Simple', type: gMENU_MODULE.cATTR_NOTE, file: 'simple'},
+            {title: 'Future Continuous', type: gMENU_MODULE.cATTR_NOTE, file: 'continuous'}
         ]}
     ]
 });
