@@ -66,6 +66,11 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Constructing Questions', type: gMENU_MODULE.cATTR_NOTE, file: 'constructing_questions'},
             {title: 'Question tags', type: gMENU_MODULE.cATTR_NOTE, file: 'question_tags'},
             {title: 'What vs Which', type: gMENU_MODULE.cATTR_NOTE, file: 'what_which'}
+        ]},
+        {id: 'past', title: 'Verbs Tenses: Past', issues: [
+            {title: 'Past Simple', type: gMENU_MODULE.cATTR_NOTE, file: 'simple'},
+            {title: 'Past Continuous', type: gMENU_MODULE.cATTR_NOTE, file: 'continuous'},
+            {title: 'Used to', type: gMENU_MODULE.cATTR_NOTE, file: 'used_to'}
         ]}
     ]
 });
