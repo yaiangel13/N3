@@ -30,8 +30,34 @@ let gPRACTICE_MODULE = {
     cICON_TIMER_KO: './assets/img/issues/time_ko.png',
     //GLOBALS
     gCURRENT_PRACTICE: null,
+    gTIMER: null,
+    gMINUTES: 0,
+    gSECONDS: 0,
     
     //FUNCTIONS
+    setTimer: function () {
+        $v('#practice_options>#timer>img').attr('src', this.cICON_TIMER_INPROG);
+
+        this.gTIMER = setInterval(() => {
+            this.gSECONDS += 1;
+            if(this.gSECONDS == 60){
+                this.gSECONDS = 0;
+                this.gMINUTES++;
+            }
+            $v('#practice_options>#timer>#timer_current').innerHTML(this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
+        }, 1000);
+        console.log('[setTimer][SETTED] Chrono mode setted from ' + this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
+    },
+
+    clearTimer: function () {
+        clearInterval(this.gTIMER);
+        console.log('[clearTimer][CLEARED] Timer ended at ' + this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
+        
+        $v('#practice_options>#timer>img').attr('src', this.cICON_TIMER_OK);
+        this.gMINUTES = 0;
+        this.gSECONDS = 0;
+    },
+
     resetPracticeOptions: function () {
         //clean current practice JSON
         this.gCURRENT_PRACTICE = null;
@@ -51,7 +77,7 @@ let gPRACTICE_MODULE = {
             var vTotalQuestions = parseInt($v('#practice_options>#score>#score_total').innerHTML());
             var vAvgMargin = 0.6;
             var vAvgControl = vTotalQuestions * vAvgMargin;
-            
+
             this.gCURRENT_PRACTICE.forEach((pBlock, pIdxBlock) => {
                 $v('#practiceBlq' + pIdxBlock).addClass('reviewed');
                 pBlock.questions.forEach((pQuestion, pIdxQuestion) => {
@@ -114,6 +140,7 @@ let gPRACTICE_MODULE = {
             $v('#practice_options>#score>#score_current').innerHTML(vSuccessTotal);
             $v('#practice_options>#score').addClass((vSuccessTotal >= vAvgControl) ? 'success' : 'fail');
             $v('#review').addClass('disabled');
+            this.clearTimer();
         });
     },
 
@@ -319,6 +346,7 @@ let gPRACTICE_MODULE = {
                 });
             });
             $v('#practice_options').css('visibility','visible');
+            this.setTimer();
         }).catch((pResponse) => {
             console.log(pResponse.message);
         });

@@ -37,4 +37,8 @@ Array.prototype.shuffle = function () {
     return this;
 };
 
+Number.prototype.zeros = function () {
+	return ("00" + this).slice(-2);
+};
+
 window.onload = N3.loader();
