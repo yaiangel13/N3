@@ -24,13 +24,13 @@ let gMENU_MODULE = {
     cICON_FLASHCARD: './assets/img/issues/flashcards.png',
     cICON_EXAM: './assets/img/aside/exam.png',
     
-    //globals
+    //GLOBALS
     gCURRENT_LEVEL: null,
     gCURRENT_ISSUE: null,
     gDEEP_LEVEL: null,
     gMENU: {levels: []},
 
-    //functions
+    //FUNCTIONS
     //clear functions
     clearIssueSelector: function () {
         $v('#issues>#issue_selector>button>selectedcontent').innerHTML('');
@@ -182,13 +182,13 @@ let gMENU_MODULE = {
         var vPathFiller = '';
         switch (pIssueType) {
             case this.cATTR_EXAM:
-                vPathFiller = this.cPATH_EXAM;
+                vPathFiller = this.cPATH_EXAM + this.cATTR_EXAM + '_';
                 break;
             case this.cATTR_EXERCISE:
-                vPathFiller = this.cPATH_EXERCISE;
+                vPathFiller = this.cPATH_EXERCISE + this.cATTR_EXERCISE + '_';
                 break;
             case this.cATTR_FLASHCARD:
-                vPathFiller = this.cPATH_FLASHCARD;
+                vPathFiller = this.cPATH_FLASHCARD + this.cATTR_FLASHCARD + '_';
                 break;
             case this.cATTR_NOTE:
             default:
@@ -216,8 +216,22 @@ let gMENU_MODULE = {
                     
                     //load note content
                     console.log('[ChangeIssueSelector][CURRENT ISSUE][' +this.gDEEP_LEVEL + '] ' + this.gCURRENT_ISSUE);
-                    $v($v().MAIN_NOTE_NODE).loadContent(this.gCURRENT_ISSUE);
+                    switch (pNode.dataset.context) {
+                        case this.cATTR_EXERCISE:
+                            //enable practice options
+                            this.setPracticeOptions(true);
+                            //call practice module to get the practice JSON and process it
+                            gPRACTICE_MODULE.processPracticeFile(this.gCURRENT_ISSUE);
+                            break;
+                        case this.cATTR_NAV:
+                        case this.cATTR_NOTE:
+                        default:
+                            //just get the content and render
+                            $v($v().MAIN_NOTE_NODE).loadContent(this.gCURRENT_ISSUE);
+                            break;
+                    }
                     this.setPaginatorArrows();
+                    gPRACTICE_MODULE.resetPracticeOptions();
                 }
             });
         });
@@ -421,6 +435,9 @@ let gMENU_MODULE = {
                                         pEvent.stopPropagation();
                                     });
                                     break;
+                                case this.cATTR_EXERCISE:
+                                case this.cATTR_FLASHCARD:
+                                case this.cATTR_NOTE:
                                 case this.cATTR_NAV:
                                 case this.cATTR_MD:
                                 case this.cATTR_FILE:

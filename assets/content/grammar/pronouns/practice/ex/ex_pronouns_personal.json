@@ -1,0 +1,134 @@
+[
+    {
+        "title": "Multiple-choice",
+        "statement": "Choose the correct word to fill the gap",
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Who is Kate? Kate is my friend. {{GAP}} is a teacher",
+                "options": ["Her", "He", "She", "His"],
+                "solution": "She"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Who is this man? This is Henry. {{GAP}} is my boss",
+                "options": ["His", "Her", "He", "She"],
+                "solution": "He"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Do you know Tom? Yes, I know {{GAP}}",
+                "options": ["she", "he", "her", "him"],
+                "solution": "him"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I don't see them. Do {{GAP}} see them?",
+                "options": ["you", "I", "they", "me"],
+                "solution": "you"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We are going to the cinema. Do you want to come with {{GAP}}?",
+                "options": ["we", "them", "us", "you"],
+                "solution": "us"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I love this book! Did you read {{GAP}}?",
+                "options": ["it", "he", "they", "she"],
+                "solution": "it"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Where are Tom and Kate living? {{GAP}} live next to my house",
+                "options": ["She", "They", "He", "We"],
+                "solution": "They"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Where's the cat? {{GAP}} is in the garden",
+                "options": ["It", "Its", "She", "He"],
+                "solution": "It"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "It's Mary's birthday today. I called {{GAP}} this morning",
+                "options": ["she", "him", "her", "it"],
+                "solution": "her"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Amy and John are my new friends. I really like {{GAP}}",
+                "options": ["they", "them", "him", "her"],
+                "solution": "them"
+            }
+        ]
+    },
+     {
+        "title": "Sentence formation",
+        "statement": "Put the words in order to form a correct sentence",
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["give", "I", "book", "to", "you", "the"],
+                "solution": "I give the book to you"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["apples", "him", "gives", "she", "to", "the"],
+                "solution": "She gives the apples to him"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["with", "they", "us", "television", "watch"],
+                "solution": "They watch television with us"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["?", "know", "you" , "do", "him"],
+                "solution": "Do you know him?"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["knows", "you", "he"],
+                "solution": "He knows you"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["want", "me", "she", "see", "to", "doesn't"],
+                "solution": "She doesn't want to see me"
+            }
+        ]
+    }
+]

@@ -1,3 +1,6 @@
+# 2.2.0
+- `PRACTICE MODULE` Added beta version alongside the first sample of exercises for personal pronouns (#9)
+
 # 2.1.12
 - `CONTENT` `GRAMMAR` Added adverbs, conjunctions, indefinite pronouns, relative pronouns, comparative & superlative, gerund & infinitive, questions, 
 past verbs, future verbs and reading (#1)

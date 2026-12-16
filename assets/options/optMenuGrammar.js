@@ -4,6 +4,7 @@ gMENU_MODULE.gMENU.levels.push({
     nav: [
         {id: 'pronouns', title: 'Pronouns', issues: [
             {title: 'Personal Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'personal'},
+            {title: 'Practice: Personal Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'pronouns_personal'},
             {title: 'Possessives Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'possessives'},
             {title: 'Demostrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demostrative'},
             {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'},

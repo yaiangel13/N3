@@ -1,12 +1,12 @@
 let gSPOTIFY_MODULE = {
-    //constants
+    //CONSTANTS
     cMODAL_WINDOW: '#spotify_wrapper',
     cMODAL_TRIGGER: '#music',
     
-    //globals
+    //GLOBALS
     gIS_LOADED: false,
     
-    //functions
+    //FUNCTIONS
     addEventModalWindow: function () {
         $v(this.cMODAL_TRIGGER).addEvent('click', (pEvent) => {
             $v('#settings .selected').clearModals(this.cMODAL_TRIGGER, this.cMODAL_WINDOW);

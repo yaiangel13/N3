@@ -36,24 +36,6 @@
     font-size: 16px;
 }
 
-.beta::after {
-    background: var(--v_red);
-    border: 1px solid var(--v_grey);
-    border-radius: 5px;
-    color: var(--v_grey);
-    content: 'BETA';
-    font-style: italic;
-    font-weight: bold;
-    padding-left: 5px;
-    padding-right: 8px;
-}
-
-.disabled {
-    cursor: not-allowed;
-    opacity: 0.3;
-    pointer-events: none;
-}
-
 /* layout definition */
 body {
     background-color: var(--v_grey);
@@ -408,6 +390,41 @@ h4 {
     color: var(--v_purple);
 }
 
+/* tags */
+.beta::after, .cambridge::after {
+    background: var(--v_red);
+    border: 1px solid var(--v_grey);
+    border-radius: 5px;
+    color: var(--v_grey);
+    font-style: italic;
+    font-weight: bold;
+    padding-left: 5px;
+    padding-right: 8px;
+}
+
+.beta::after {
+    content: 'BETA';
+}
+
+.cambridge.cam_reading::after {
+    content: 'READING: PART ' attr(data-part);;
+}
+.cambridge.cam_UoE::after {
+    content: 'USE OF ENGLISH: PART ' attr(data-part);;
+}
+.cambridge.cam_writing::after {
+    content: 'WRITTING: ' attr(data-part);;
+}
+.cambridge.cam_speaking::after {
+    content: 'SPEAKING: PART ' attr(data-part);;
+}
+
+.disabled {
+    cursor: not-allowed;
+    opacity: 0.3;
+    pointer-events: none;
+}
+
 /* split on columns without table */
 .divCols {
     display: flex;
@@ -431,12 +448,72 @@ h4 {
     color: var(--v_purple);
 }
 
-.success {
-    color: var(--v_green);
+/* practice */
+div.reviewed {
+    pointer-events: none;
 }
 
-.fail {
-    color: var(--v_red);
+.gap {
+    border-bottom: 1px solid var(--v_white);
+    padding-right: 100px;
+}
+
+.solutionWrapper, input[type="text"] {
+    box-sizing: border-box;
+    margin: 5px 10px;
+}
+
+input[type="radio"] {
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+input[type="radio"]+label {
+    margin-right: 10px;
+}
+
+[type="text"], input[type="radio"]:checked+label {
+    color: var(--v_blue);
+}
+
+input[type="text"] {
+    background: var(--v_grey);
+    border: none;
+    border-bottom: 2px solid var(--v_white);
+    outline: none;
+}
+
+input[type='radio'] {
+    accent-color: var(--v_blue);
+}
+
+input[type="text"]:focus {
+    border-bottom: 2px solid var(--v_blue) !important;
+    outline: none;
+}
+
+.success, .success>*, input[type="text"].success,input[type="radio"].success+label {
+    color: var(--v_green) !important;
+}
+
+input[type="text"].success {
+    border-bottom: 2px solid var(--v_green) !important;
+}
+
+input[type='radio'].success {
+    accent-color: var(--v_green) !important;
+}
+
+.fail, .fail>*, input[type="text"].fail,input[type="radio"].fail+label {
+    color: var(--v_red) !important;
+}
+
+input[type="text"].fail {
+    border-bottom: 2px solid var(--v_red) !important;
+}
+
+input[type='radio'].fail {
+    accent-color: var(--v_red) !important;
 }
 
 /* dialogue */
