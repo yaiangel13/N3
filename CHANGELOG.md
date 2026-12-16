@@ -1,9 +1,10 @@
-# 2.2.2
-- `PRACTICE MODULE` Added beta version for the exercises type with chrono mode alongside the first sample of exercises on personal pronouns (#9)
+# 2.2.3
+- `PRACTICE MODULE` Added beta version for the exercises practice type with chrono mode (#9)
+- `CONTENT` `PRACTICE` Added exercises for pronouns: personal, possessive, and demonstrative (#1)
 
 # 2.1.12
 - `CONTENT` `GRAMMAR` Added adverbs, conjunctions, indefinite pronouns, relative pronouns, comparative & superlative, gerund & infinitive, questions, 
-past verbs, future verbs and reading (#1)
+past verbs, future verbs, and reading (#1)
 - `MENU MODULE` Fix swapped menu content and reorganize menu entries (#1) (#2)
 - `CORE` Code update, refactoring, and standardization (#2)
 - `FILE MODULE` Added beta version alongside the beta user manual (#13)

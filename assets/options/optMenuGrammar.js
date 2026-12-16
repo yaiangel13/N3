@@ -5,8 +5,10 @@ gMENU_MODULE.gMENU.levels.push({
         {id: 'pronouns', title: 'Pronouns', issues: [
             {title: 'Personal Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'personal'},
             {title: 'Practice: Personal Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'pronouns_personal'},
-            {title: 'Possessives Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'possessives'},
-            {title: 'Demostrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demostrative'},
+            {title: 'Possessive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'possessives'},
+            {title: 'Practice: Possessive Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'pronouns_possessive'},
+            {title: 'Demonstrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demonstrative'},
+            {title: 'Practice: Demonstrative Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'pronouns_demonstrative'},
             {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'},
             {title: 'Quantifiers Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quantifiers'},
             {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},

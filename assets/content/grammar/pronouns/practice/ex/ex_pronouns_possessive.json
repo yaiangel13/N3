@@ -1,0 +1,106 @@
+[
+    {
+        "title": "Multiple-choice",
+        "statement": "Choose the correct word to fill the gap",
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This car is {{GAP}} car. This car is his",
+                "options": ["he", "her", "his", "hers"],
+                "solution": "his"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This house is our house. This house is {{GAP}}",
+                "options": ["our", "ours", "we", "its"],
+                "solution": "ours"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This hat is my hat. This hat is {{GAP}}",
+                "options": ["I", "me", "mine", "its"],
+                "solution": "mine"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This is your bike. This bike is {{GAP}}",
+                "options": ["you", "your", "yous", "yours"],
+                "solution": "yours"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This is {{GAP}} dog. This dog is hers",
+                "options": ["her", "his", "hers", "she"],
+                "solution": "hers"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "These are {{GAP}} children. These children are theirs",
+                "options": ["theirs", "them", "they", "their"],
+                "solution": "their"
+            }
+        ]
+    },
+     {
+        "title": "Sentence formation",
+        "statement": "Put the words in order to form a correct sentence",
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["book", "this", "hers", "is"],
+                "solution": "This book is hers"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["cat", "this", "my", "is"],
+                "solution": "This is my cat"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["are", "papers", "yours", "these"],
+                "solution": "These papers are yours"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["our", "house", "is", "this"],
+                "solution": "This is our house"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["his", "this", "is", "jacket"],
+                "solution": ["This is his jacket", "This jacket is his"]
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["her", "them", "phone", "I", "number", "gave"],
+                "solution": "I gave them her phone number"
+            }
+        ]
+    }
+]

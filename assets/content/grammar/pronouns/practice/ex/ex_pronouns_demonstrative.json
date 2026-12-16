@@ -1,0 +1,120 @@
+[
+    {
+        "title": "Multiple-choice",
+        "statement": "Choose the correct word to fill the gap",
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} is my car here",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "This"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} are my children over there in the park",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "Those"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} is my car over there",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "That"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} are my children here",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "These"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} bike over there is mine",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "That"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Do you know {{GAP}} boys over there?",
+                "options": ["this", "that", "these", "those"],
+                "solution": "those"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Can I use {{GAP}} pencil here?",
+                "options": ["this", "that", "these", "those"],
+                "solution": "this"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I love {{GAP}} biscuits here",
+                "options": ["this", "that", "these", "those"],
+                "solution": "these"
+            }
+        ]
+    },
+     {
+        "title": "Gapped sentence",
+        "statement": "Complete the sentence with the correct demonstrative pronoun",
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} pencil in my hand is mine",
+                "options": [],
+                "solution": "This"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} dogs over there are John's",
+                "options": [],
+                "solution": "Those"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "[On the telephone] Hello, {{GAP}} is Katie",
+                "options": [],
+                "solution": "this"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I like {{GAP}} cookies here on this plate",
+                "options": [],
+                "solution": "these"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Don't do {{GAP}}! It's very noisy!",
+                "options": [],
+                "solution": "that"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Can I see {{GAP}} trousers over there?",
+                "options": [],
+                "solution": "those"
+            }
+        ]
+    }
+]
