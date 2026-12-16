@@ -1,4 +1,4 @@
-# 2.2.1
+# 2.2.2
 - `PRACTICE MODULE` Added beta version for the exercises type with chrono mode alongside the first sample of exercises on personal pronouns (#9)
 
 # 2.1.12

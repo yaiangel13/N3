@@ -69,6 +69,7 @@ let gPRACTICE_MODULE = {
         $v('#practice_options>#score').removeClass(['success', 'fail']);
         $v('#review').removeClass('disabled');
         $v('#practice_options').css('visibility','hidden');
+        this.clearTimer();
     },
 
     setReviewBtnEvent: function () {
