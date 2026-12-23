@@ -1,7 +1,7 @@
 [
     {
         "title": "Multiple-choice",
-        "statement": "Choose the correct word to fill the gap",
+        "statement": ["Choose the correct word to fill the gap"],
         "cam_reading": 0,
         "cam_UoE": 0,
         "cam_writing": null,
@@ -81,7 +81,7 @@
     },
      {
         "title": "Sentence formation",
-        "statement": "Put the words in order to form a correct sentence",
+        "statement": ["Put the words in order to form a correct sentence"],
         "cam_reading": 0,
         "cam_UoE": 0,
         "cam_writing": null,

@@ -10,6 +10,7 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Demonstrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demonstrative'},
             {title: 'Practice: Demonstrative Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'pronouns_demonstrative'},
             {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'},
+            {title: 'Practice: Reflexive Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'pronouns_reflexive'},
             {title: 'Quantifiers Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quantifiers'},
             {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},
             {title: 'Relative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'relative'}

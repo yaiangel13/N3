@@ -1,0 +1,123 @@
+[
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct word to fill the gap"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "They can help {{GAP}}",
+                "options": ["yourselves", "itself", "themselves", "each other"],
+                "solution": "themselves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "You (singular) can do it {{GAP}}",
+                "options": ["yourself", "yourselves", "itself", "myself"],
+                "solution": "yourself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "You (plural) can do it {{GAP}}",
+                "options": ["yourself", "yourselves", "itself", "myself"],
+                "solution": "yourselves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "He cleaned the kitchen {{GAP}}",
+                "options": ["herself", "itself", "himself", "themselves"],
+                "solution": "himself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I did my homework all by {{GAP}}",
+                "options": ["itself", "ourselves", "yourself", "myself"],
+                "solution": "myself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We made the cake all by {{GAP}}",
+                "options": ["each other", "yourselves", "ourselves", "myself"],
+                "solution": "ourselves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Did she paint the rooms {{GAP}}",
+                "options": ["itself", "himself", "themselves", "herself"],
+                "solution": "herself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "That dog just bit {{GAP}}",
+                "options": ["itself", "himself", "herself", "myself"],
+                "solution": "itself"
+            }
+        ]
+    },
+     {
+        "title": "Gapped sentence",
+        "statement": [
+            "Complete the sentence with the correct reflexive pronoun",
+            "Valid options: {{MARK}}myself{{/MARK}} {{MARK}}yourself{{/MARK}} {{MARK}}yourselves{{/MARK}} {{MARK}}himself{{/MARK}} {{MARK}}herself{{/MARK}} {{MARK}}itself{{/MARK}} {{MARK}}ourselves{{/MARK}} {{MARK}}themselves{{/MARK}} {{MARK}}each other{{/MARK}}"
+        ],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "You and Sam can do the exercise {{GAP}}",
+                "options": [],
+                "solution": "yourselves"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Kim kissed Tom. Tom kissed Kim. They kissed {{GAP}}",
+                "options": [],
+                "solution": "each other"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He did his homework {{GAP}}",
+                "options": [],
+                "solution": "himself"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We can make dinner {{GAP}}",
+                "options": [],
+                "solution": "ourselves"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The dog just hurt {{GAP}} on that rock",
+                "options": [],
+                "solution": "itself"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "She taught {{GAP}} to play the piano",
+                "options": [],
+                "solution": "herself"
+            }
+        ]
+    }
+]

@@ -2,12 +2,12 @@
  * PRACTICE JSON DEFINITION:
  * [
  *     {
- *         "title": "title",                         // short text | Block title or heading for the exercise section
- *         "statement": "statement",                 // long text  | Main exercise prompt or instructions
- *         "cam_reading": 0,                         // number     | Cambridge Reading part tag (1, 5, 6, or 7; 0 = disabled)
- *         "cam_UoE": 0,                             // number     | Cambridge Use of English part tag (2, 3, or 4; 0 = disabled)
- *         "cam_writing": null,                      // short text | Cambridge Writing text type ("essay", "article", "letter", "email", "review"; null = disabled)
- *         "cam_speaking": 0,                        // number     | Cambridge Speaking part tag (1, 2, 3, or 4; 0 = disabled)
+ *         "title": "title",                         // short text  | Block title or heading for the exercise section
+ *         "statement": ["statement"],               // text array  | Main exercise multiline prompt or instructions (supports {{GAP}}, {{MARK}}...{{/MARK}})
+ *         "cam_reading": 0,                         // number      | Cambridge Reading part tag (1, 5, 6, or 7; 0 = disabled)
+ *         "cam_UoE": 0,                             // number      | Cambridge Use of English part tag (2, 3, or 4; 0 = disabled)
+ *         "cam_writing": null,                      // short text  | Cambridge Writing text type ("essay", "article", "letter", "email", "review"; null = disabled)
+ *         "cam_speaking": 0,                        // number      | Cambridge Speaking part tag (1, 2, 3, or 4; 0 = disabled)
  *         "questions": [
  *             {
  *                 "writeable": false,               // boolean     | True if the question requires a writing space (false = multiple-choice)
@@ -279,7 +279,7 @@ let gPRACTICE_MODULE = {
                 var vBlockStatement = $v().createElement({
                     label: 'p',
                     id: vBlockID + '-statement',
-                    innerHTML: pBlock.statement
+                    innerHTML: pBlock.statement.join('<br/>').replaceAll('{{MARK}}','<span class="md_code_line">').replaceAll('{{/MARK}}','</span>')
                 });
                 $v(' #' + vBlockID).appendChilds(vBlockStatement);
 
