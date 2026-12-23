@@ -161,8 +161,9 @@ body::after {
 
 #note>#notebar {
     align-items: center;
+    border-bottom: 2px solid var(--v_n3_blue);
     border-radius: 15px 15px 0px 0px;
-    background: var(--v_lightGrey);
+    background: var(--v_grey);
     display: flex;
     flex: 1 1;
     flex-wrap: wrap-reverse;
@@ -335,27 +336,27 @@ body::after {
 }
 
 /* scrollbar */
-::-webkit-scrollbar {
+::-webkit-scrollbar, ::picker(select)::-webkit-scrollbar {
+    background: var(--v_grey);
     width: 12px;
 }
 
-::-webkit-scrollbar-track {
+::-webkit-scrollbar-track, ::picker(select)::-webkit-scrollbar-track {
     border-radius: 0px 10px 10px 0px;
     box-shadow: inset 0px 0px 5px var(--v_lightGrey);
 }
 
 #note>#note_content::-webkit-scrollbar-track {
     border-radius: 0px 0px 10px 0px;
-    box-shadow: inset 0px 0px 5px var(--v_lightGrey);
 }
 
-::-webkit-scrollbar-thumb {
+::-webkit-scrollbar-thumb, ::picker(select)::-webkit-scrollbar-thumb {
     /* Handle */
     background: var(--v_n3_blue);
     border-radius: 0px 10px 10px 0px;
 }
 
-::-webkit-scrollbar-thumb:hover {
+::-webkit-scrollbar-thumb:hover, ::picker(select)::-webkit-scrollbar-thumb:hover {
     /* Handle on hover */
     background: var(--v_blue);
 }
@@ -548,18 +549,16 @@ input[type='radio'].fail {
 /* customized select */
 select, ::picker(select) {
     appearance: base-select;
-}
-
-select {
     border: none;
     background-color: var(--v_n3_blue);
     border-radius: 15px;
-    padding: 5px;
+    max-height: calc(6 * 34px);
+    overflow-y: auto;
     width: 350px;
 }
 
 select.disabled {
-    background-color: var(--v_lightGrey);
+    background-color: var(--v_grey);
     opacity: 1;
 }
 
@@ -615,7 +614,7 @@ option:checked {
     pointer-events: none;
 }
 
-select:hover, option:hover {
+select:open, select:hover, option:hover {
     background: var(--v_blue);
 }
 
