@@ -1,7 +1,8 @@
-# 2.2.5
+# 2.2.6
 - `CORE` Notebar & Issue selector style revamp (#2)
 - `PRACTICE MODULE` Added beta version for the exercises practice type with chrono mode (#9)
 - `CONTENT` `PRACTICE` Added exercises for pronouns: personal, possessive, demonstrative, and reflexive (#1)
+- `CONTENT` `VOCABULARY` Added new vocabulary on different topics
 
 # 2.1.12
 - `CONTENT` `GRAMMAR` Added adverbs, conjunctions, indefinite pronouns, relative pronouns, comparative & superlative, gerund & infinitive, questions, 
