@@ -31,31 +31,56 @@ let gPRACTICE_MODULE = {
     //GLOBALS
     gCURRENT_PRACTICE: null,
     gTIMER: null,
+    gCHRONO: true,
     gMINUTES: 0,
     gSECONDS: 0,
     
     //FUNCTIONS
-    setTimer: function () {
+    setTimer: function (pLimit) {
         $v('#practice_options>#timer>img').attr('src', this.cICON_TIMER_INPROG);
+        
+        this.gCHRONO = (pLimit != undefined == 0) ? true : false;
+        this.gMINUTES = (pLimit != undefined) ? Number(pLimit) : 0;
 
         this.gTIMER = setInterval(() => {
-            this.gSECONDS += 1;
-            if(this.gSECONDS == 60){
-                this.gSECONDS = 0;
-                this.gMINUTES++;
+            if (this.gCHRONO) {
+                this.gSECONDS += 1;
+                if(this.gSECONDS == 60){
+                    this.gSECONDS = 0;
+                    this.gMINUTES++;
+                }
+            } else {
+                this.gSECONDS -= 1;
+                if(this.gSECONDS == -1){
+                    this.gSECONDS = 59;
+                    this.gMINUTES--;
+                }
+                if (this.gMINUTES == -1) {
+                    $v('#practice_options>#timer>img').attr('src', this.cICON_TIMER_KO);
+                    console.log('[setTimer][TIMEOUT] Limit time reached');
+                    $v('#review').triggerEvent('click');
+                }
             }
             $v('#practice_options>#timer>#timer_current').innerHTML(this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
         }, 1000);
-        console.log('[setTimer][SETTED] Chrono mode setted from ' + this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
+        console.log('[setTimer][SETTED] ' + ((this.gCHRONO) ? 'Chrono' : 'Countdown') + ' mode setted from ' +
+            this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
     },
 
     clearTimer: function () {
-        clearInterval(this.gTIMER);
-        console.log('[clearTimer][CLEARED] Timer ended at ' + this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
-        
-        $v('#practice_options>#timer>img').attr('src', this.cICON_TIMER_OK);
-        this.gMINUTES = 0;
-        this.gSECONDS = 0;
+        if (this.gTIMER != null) {
+            clearInterval(this.gTIMER);
+            console.log('[clearTimer][CLEARED] Timer ended at ' + this.gMINUTES.zeros() + ':' + this.gSECONDS.zeros());
+            
+            if (($v('#practice_options>#timer>img').attr('src') == this.cICON_TIMER_INPROG)) {
+                $v('#practice_options>#timer>img').attr('src', this.cICON_TIMER_OK);
+            }
+            
+            this.gTIMER = null;
+            this.gLIMIT = 0;
+            this.gMINUTES = 0;
+            this.gSECONDS = 0;
+        }
     },
 
     resetPracticeOptions: function () {
@@ -69,6 +94,7 @@ let gPRACTICE_MODULE = {
         $v('#practice_options>#score>#score_current').innerHTML('0');
         $v('#practice_options>#score>#score_total').innerHTML('0');
         $v('#practice_options>#score').removeClass(['success', 'fail']);
+        $v('#practice_options>#timer>#timer_current').removeClass(['success', 'fail']);
         $v('#review').removeClass('disabled');
         $v('#practice_options').css('visibility','hidden');
     },
@@ -189,6 +215,7 @@ let gPRACTICE_MODULE = {
             $v('#practice_options>#score').addClass((vSuccessTotal >= vAvgControl) ? 'success' : 'fail');
             $v('#review').addClass('disabled');
             this.clearTimer();
+            $v('#practice_options>#timer>#timer_current').addClass(($v('#practice_options>#timer>img').attr('src') != this.cICON_TIMER_KO) ? 'success' : 'fail');
         });
     },
 
@@ -231,7 +258,7 @@ let gPRACTICE_MODULE = {
         }
     },
 
-    processPracticeFile: function (pAsset) {
+    processPracticeFile: function (pAsset, pLimit) {
         pAsset = pAsset.replaceAll('-', '/');
         $v().ajax({
             method: 'GET',
@@ -411,7 +438,7 @@ let gPRACTICE_MODULE = {
                 });
             });
             $v('#practice_options').css('visibility','visible');
-            this.setTimer();
+            this.setTimer(pLimit);
         }).catch((pResponse) => {
             console.log(pResponse.message);
         });

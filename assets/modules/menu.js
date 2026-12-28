@@ -10,19 +10,19 @@ let gMENU_MODULE = {
     cATTR_FILE: 'file', //file system, render files like PDF
     //ISSUE TYPES:
     cATTR_NOTE: 'note', //regular HTML file
-    cATTR_EXAM: 'exam', //exam, process with `practice` module
+    cATTR_TEST: 'ts', //test, process with `practice` module
     cATTR_EXERCISE: 'ex', //exercise, process with `practice` module
     cATTR_FLASHCARD: 'fs', //flashcards, process with `practice` module
     //ISSUE FOLDERS
     cPATH_NOTE: '-',
-    cPATH_EXAM: '-practice-exam-',
+    cPATH_TEXT: '-practice-ts-',
     cPATH_EXERCISE: '-practice-ex-',
     cPATH_FLASHCARD: '-practice-fs-',
     //ISSUE ICONS
     cICON_ISSUE: './assets/img/issues/issue.png',
     cICON_EXERCISE: './assets/img/issues/exercise.png',
     cICON_FLASHCARD: './assets/img/issues/flashcards.png',
-    cICON_EXAM: './assets/img/aside/exam.png',
+    cICON_TEST: './assets/img/aside/test.png',
     
     //GLOBALS
     gCURRENT_LEVEL: null,
@@ -133,15 +133,16 @@ let gMENU_MODULE = {
         var vLevelID = this.gMENU.levels[vDeepLevel[0]].id;
         var vNavID = this.gMENU.levels[vDeepLevel[0]].nav[vDeepLevel[1]].id;
         var vIssueFile = this.gMENU.levels[vDeepLevel[0]].nav[vDeepLevel[1]].issues[vNextIssueDeep].file;
+        var vIssueType = this.gMENU.levels[vDeepLevel[0]].nav[vDeepLevel[1]].issues[vNextIssueDeep].type;
         var vIssueTitle = this.gMENU.levels[vDeepLevel[0]].nav[vDeepLevel[1]].issues[vNextIssueDeep].title;
 
         //refresh globals
-        this.gCURRENT_ISSUE = vLevelID + '-' + vNavID + '-' + vIssueFile;
+        this.gCURRENT_ISSUE = vLevelID + '-' + vNavID + this.getIssuePathByID(vIssueType, vIssueFile);
         this.gDEEP_LEVEL = vDeepLevel[0] + '-' + vDeepLevel[1] + '-' + vNextIssueDeep;
 
         //load content by triggering the onChange of the issue selector
         console.log('[loadContentForward][SET NEXT ISSUE][' + this.gDEEP_LEVEL + '] ' + this.gCURRENT_ISSUE);
-        $v('#issues>#issue_selector').value(vIssueTitle);
+        $v('#issues>#issue_selector').value(this.getIssuePrefixByID(vIssueType) + vIssueTitle);
         $v('#issues>#issue_selector').triggerEvent('change');
     },
 
@@ -166,8 +167,8 @@ let gMENU_MODULE = {
     //issue selector functionality
     getIssueSelectorIcon: function (pIssueType) {
         switch (pIssueType) {
-            case this.cATTR_EXAM:
-                return this.cICON_EXAM;
+            case this.cATTR_TEST:
+                return this.cICON_TEST;
             case this.cATTR_EXERCISE:
                 return this.cICON_EXERCISE;
             case this.cATTR_FLASHCARD:
@@ -178,17 +179,17 @@ let gMENU_MODULE = {
         }
     },
 
-    getIssuePathByID: function (pIssueType, pIssueFile, pNav) {
+    getIssuePathByID: function (pIssueType, pIssueFile, pNav = '') {
         var vPathFiller = '';
         switch (pIssueType) {
-            case this.cATTR_EXAM:
-                vPathFiller = this.cPATH_EXAM + this.cATTR_EXAM + '_';
+            case this.cATTR_TEST:
+                vPathFiller = this.cPATH_TEXT;
                 break;
             case this.cATTR_EXERCISE:
-                vPathFiller = this.cPATH_EXERCISE + this.cATTR_EXERCISE + '_';
+                vPathFiller = this.cPATH_EXERCISE;
                 break;
             case this.cATTR_FLASHCARD:
-                vPathFiller = this.cPATH_FLASHCARD + this.cATTR_FLASHCARD + '_';
+                vPathFiller = this.cPATH_FLASHCARD;
                 break;
             case this.cATTR_NOTE:
             default:
@@ -197,6 +198,21 @@ let gMENU_MODULE = {
         }
 
         return pNav + vPathFiller + pIssueFile;
+    },
+
+    getIssuePrefixByID: function (pIssueType) {
+        var vPathFiller = '';
+        switch (pIssueType) {
+            case this.cATTR_TEST:
+                return 'Test: ';
+            case this.cATTR_EXERCISE:
+                return 'Practice: ';
+            case this.cATTR_FLASHCARD:
+                return 'Flashcards: ';
+            case this.cATTR_NOTE:
+            default:
+                return '';
+        }
     },
 
     setOnChangeIssueSelector: function () {
@@ -212,17 +228,21 @@ let gMENU_MODULE = {
                     //update selected issue icon
                     $v('#issues>#issues_icon').attr('src', pNode.firstChild.src);
                     //enable practice options if proceed
-                    this.setPracticeOptions(([this.cATTR_EXAM, this.cATTR_EXERCISE].includes(pNode.dataset.context)) ? true : false);
+                    this.setPracticeOptions(([this.cATTR_TEST, this.cATTR_EXERCISE].includes(pNode.dataset.context)) ? true : false);
                     
                     //load note content
                     console.log('[ChangeIssueSelector][CURRENT ISSUE][' +this.gDEEP_LEVEL + '] ' + this.gCURRENT_ISSUE);
                     switch (pNode.dataset.context) {
                         case this.cATTR_EXERCISE:
+                        case this.cATTR_TEST:
                             //enable practice options
                             this.setPracticeOptions(true);
                             //call practice module to get the practice JSON and process it
-                            gPRACTICE_MODULE.processPracticeFile(this.gCURRENT_ISSUE);
+                            gPRACTICE_MODULE.processPracticeFile(this.gCURRENT_ISSUE, pNode.dataset.limit);
                             break;
+                        case this.cATTR_MD:
+                        case this.cATTR_FILE:
+                        case this.cATTR_FLASHCARD:
                         case this.cATTR_NAV:
                         case this.cATTR_NOTE:
                         default:
@@ -232,6 +252,7 @@ let gMENU_MODULE = {
                     }
                     this.setPaginatorArrows();
                     gPRACTICE_MODULE.resetPracticeOptions();
+                    return;
                 }
             });
         });
@@ -243,6 +264,7 @@ let gMENU_MODULE = {
         pIssues.forEach((pIssue, pIdxIssue) => {
             var vIssueIcon = this.getIssueSelectorIcon(pIssue.type);
             var vIssueID = this.getIssuePathByID(pIssue.type, pIssue.file, pNav);
+            var vPrefix = this.getIssuePrefixByID(pIssue.type);
             
             var vOptionElement = $v().createElement({
                 label: 'option',
@@ -259,12 +281,15 @@ let gMENU_MODULE = {
             var vOptionSpan = $v().createElement({
                 label: 'span',
                 classes: ['issue_name'],
-                innerHTML: pIssue.title
+                innerHTML: vPrefix + pIssue.title
             });
 
             //append issue on selector
             $v('#issues>#issue_selector').appendChilds(vOptionElement);
             $v('#issues>#issue_selector>#' + vIssueID).appendChilds([vOptionImg, vOptionSpan]);
+
+            //set test limit time if needed
+            if (pIssue.type == this.cATTR_TEST) $v('#issues>#issue_selector>#' + vIssueID).attr('data-limit', pIssue.limit);
         });
 
         //update selector icon to match first issue type
@@ -279,16 +304,12 @@ let gMENU_MODULE = {
         this.gDEEP_LEVEL = vDeepLevel.join('-');
         
         console.log('[loadContentEvent][LOAD CONTENT TRIGGER] ' + vTriggerID);
-        if (vContext != this.cATTR_EXAM) {
-            if ($v('#' + vTriggerID).attr('data-issues') == 'true') {
-                var vIssues = this.gMENU.levels[vDeepLevel[0]].nav[vDeepLevel[1]].issues;
-                //set current issue to main issue of nav
-                this.gCURRENT_ISSUE = this.getIssuePathByID(vIssues[0].type, vIssues[0].file, vTriggerID);
-                this.loadIssueSelector(vIssues, vTriggerID, this.gDEEP_LEVEL);
-                this.setPaginartor((vIssues.length > 1) ? true : false);
-            } else {
-                this.setPaginartor(false);
-            }
+        if ($v('#' + vTriggerID).attr('data-issues') == 'true') {
+            var vIssues = this.gMENU.levels[vDeepLevel[0]].nav[vDeepLevel[1]].issues;
+            //set current issue to main issue of nav
+            this.gCURRENT_ISSUE = this.getIssuePathByID(vIssues[0].type, vIssues[0].file, vTriggerID);
+            this.loadIssueSelector(vIssues, vTriggerID, this.gDEEP_LEVEL);
+            this.setPaginartor((vIssues.length > 1) ? true : false);
         } else {
             this.setPaginartor(false);
         }
@@ -309,18 +330,6 @@ let gMENU_MODULE = {
                 $v().processMD(vIssues[0].file);
                 $v('#note').css('visibility','visible');
                 return;
-            case this.cATTR_EXAM:
-                //set current issue to exam of nav
-                this.gCURRENT_ISSUE = vTriggerID;
-                this.loadIssueSelector([{
-                    title: 'EXAM: ' + pEvent.currentTarget.parentElement.innerText,
-                    type: vContext,
-                    file: vTriggerID.split('-').slice(-1)
-                }]);
-                //enable practice options
-                this.setPracticeOptions(true);
-                //call practice module
-                break;
             case this.cATTR_FILE:
                 this.loadIssueSelector([{
                     title: pEvent.currentTarget.innerHTML,
@@ -340,6 +349,10 @@ let gMENU_MODULE = {
                 $v($v().MAIN_NOTE_NODE).addWatermark();
                 window.open('./' + vIssues[0].file + '.pdf', '_blank', 'noopener,noreferrer');
                 return;
+            case this.cATTR_TEST:
+            case this.cATTR_EXERCISE:
+            case this.cATTR_FLASHCARD:
+            case this.cATTR_NOTE:
             case this.cATTR_NAV:
             default:
                 //nothing extra to do, just load content
@@ -385,7 +398,6 @@ let gMENU_MODULE = {
                         if (vCurrentLevel != vEventTarget) {
                             //clear current selected nav and/or exam
                             $v('#aside>div.selected').removeClass('selected');
-                            $v('#aside>div>img').removeClass('selected');
                             //set event nav and load his content
                             $v('#' + pEvent.currentTarget.id).toggleSelected();
                             this.loadContentEvent(pEvent);
@@ -402,39 +414,7 @@ let gMENU_MODULE = {
                                 case this.cATTR_DISABLED:
                                     $v('#aside>#' + vNavID).addClass('disabled');
                                     break;
-                                case this.cATTR_EXAM:
-                                    var vExamID = vNavID + this.cPATH_EXAM + vNavID.split('-')[1];
-                                    var vBtnExam = $v().createElement({
-                                        label: 'img',
-                                        id: vExamID,
-                                        classes: ['icon','menu_icon'],
-                                        attrs: [
-                                            {attr: 'src', value: this.cICON_EXAM}, {attr: 'alt', value: 'exam'},
-                                            {attr: 'data-context', value: pAttribute}, {attr: 'data-deep', value: vDeepLevel}
-                                        ]
-                                    });
-
-                                    $v('#aside>#' + vNavID).appendChilds(vBtnExam);
-
-                                    //set exam icon event
-                                    $v('#aside>#' + vNavID + '>#' + vExamID).addEvent('click', (pEvent) => {
-                                        var vEventTarget = pEvent.currentTarget.id;
-                                        var vCurrentExam = $v('#aside>div>img.selected').attr('id');
-
-                                        //clear current selected exam and his nav
-                                        $v('#aside>div>img').removeClass('selected');
-                                        this.clearNote();
-
-                                        //if same exam triggered prevent reload
-                                        if (vCurrentExam != vEventTarget) {
-                                            //set event exam and his nav and load exam content
-                                            $v('#' + pEvent.currentTarget.parentElement.id).toggleSelected();
-                                            $v('#' + pEvent.currentTarget.id).toggleSelected();
-                                            this.loadContentEvent(pEvent);
-                                        }
-                                        pEvent.stopPropagation();
-                                    });
-                                    break;
+                                case this.cATTR_TEST:
                                 case this.cATTR_EXERCISE:
                                 case this.cATTR_FLASHCARD:
                                 case this.cATTR_NOTE:

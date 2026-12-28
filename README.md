@@ -19,7 +19,7 @@ Key features of **N3** include:
 - Spotify iFrame API integration
 - Built-in user manual and documentation
 - Topic-based practical exercises
-- Timed exams with automated scoring
+- Timed tests with automated scoring
 - Vocabulary flashcards
 
 ### QUESTIONS?
