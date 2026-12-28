@@ -1,5 +1,6 @@
-# 2.4.0
+# 2.4.1
 - `CORE` Revamped note structure and added vocabulary tables (#2)
+- `MENU MODULE` Reorganized the reading menu structure (#2)
 
 # 2.3.1
 - `CORE` Updated, refactored, and standardized code for the practice module test mode (#2)
