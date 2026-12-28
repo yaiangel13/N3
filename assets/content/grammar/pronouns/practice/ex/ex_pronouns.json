@@ -1,0 +1,430 @@
+[
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct word to fill the gap"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Who is Kate? Kate is my friend. {{GAP}} is a teacher",
+                "options": ["Her", "He", "She", "His"],
+                "solution": "She"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Who is this man? This is Henry. {{GAP}} is my boss",
+                "options": ["His", "Her", "He", "She"],
+                "solution": "He"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Do you know Tom? Yes, I know {{GAP}}",
+                "options": ["she", "he", "her", "him"],
+                "solution": "him"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I don't see them. Do {{GAP}} see them?",
+                "options": ["you", "I", "they", "me"],
+                "solution": "you"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We are going to the cinema. Do you want to come with {{GAP}}?",
+                "options": ["we", "them", "us", "you"],
+                "solution": "us"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I love this book! Did you read {{GAP}}?",
+                "options": ["it", "he", "they", "she"],
+                "solution": "it"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Where are Tom and Kate living? {{GAP}} live next to my house",
+                "options": ["She", "They", "He", "We"],
+                "solution": "They"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Where's the cat? {{GAP}} is in the garden",
+                "options": ["It", "Its", "She", "He"],
+                "solution": "It"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "It's Mary's birthday today. I called {{GAP}} this morning",
+                "options": ["she", "him", "her", "it"],
+                "solution": "her"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Amy and John are my new friends. I really like {{GAP}}",
+                "options": ["they", "them", "him", "her"],
+                "solution": "them"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This car is {{GAP}} car. This car is his",
+                "options": ["he", "her", "his", "hers"],
+                "solution": "his"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This house is our house. This house is {{GAP}}",
+                "options": ["our", "ours", "we", "its"],
+                "solution": "ours"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This hat is my hat. This hat is {{GAP}}",
+                "options": ["I", "me", "mine", "its"],
+                "solution": "mine"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This is your bike. This bike is {{GAP}}",
+                "options": ["you", "your", "yous", "yours"],
+                "solution": "yours"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "This is {{GAP}} dog. This dog is hers",
+                "options": ["her", "his", "hers", "she"],
+                "solution": "hers"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "These are {{GAP}} children. These children are theirs",
+                "options": ["theirs", "them", "they", "their"],
+                "solution": "their"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} is my car here",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "This"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} are my children over there in the park",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "Those"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} are my children here",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "These"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} bike over there is mine",
+                "options": ["This", "That", "These", "Those"],
+                "solution": "That"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Do you know {{GAP}} boys over there?",
+                "options": ["this", "that", "these", "those"],
+                "solution": "those"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Can I use {{GAP}} pencil here?",
+                "options": ["this", "that", "these", "those"],
+                "solution": "this"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I love {{GAP}} biscuits here",
+                "options": ["this", "that", "these", "those"],
+                "solution": "these"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "They can help {{GAP}}",
+                "options": ["yourselves", "itself", "themselves", "each other"],
+                "solution": "themselves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "You (singular) can do it {{GAP}}",
+                "options": ["yourself", "yourselves", "itself", "myself"],
+                "solution": "yourself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "You (plural) can do it {{GAP}}",
+                "options": ["yourself", "yourselves", "itself", "myself"],
+                "solution": "yourselves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "He cleaned the kitchen {{GAP}}",
+                "options": ["herself", "itself", "himself", "themselves"],
+                "solution": "himself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I did my homework all by {{GAP}}",
+                "options": ["itself", "ourselves", "yourself", "myself"],
+                "solution": "myself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We made the cake all by {{GAP}}",
+                "options": ["each other", "yourselves", "ourselves", "myself"],
+                "solution": "ourselves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Did she paint the rooms {{GAP}}",
+                "options": ["itself", "himself", "themselves", "herself"],
+                "solution": "herself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "That dog just bit {{GAP}}",
+                "options": ["itself", "himself", "herself", "myself"],
+                "solution": "itself"
+            }
+        ]
+    },
+    {
+        "title": "Sentence formation",
+        "statement": ["Put the words in order to form a correct sentence"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["give", "I", "book", "to", "you", "the"],
+                "solution": "I give the book to you"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["apples", "him", "gives", "she", "to", "the"],
+                "solution": "She gives the apples to him"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["with", "they", "us", "television", "watch"],
+                "solution": "They watch television with us"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["?", "know", "you" , "do", "him"],
+                "solution": "Do you know him?"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["knows", "you", "he"],
+                "solution": "He knows you"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["want", "me", "she", "see", "to", "doesn't"],
+                "solution": "She doesn't want to see me"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["book", "this", "hers", "is"],
+                "solution": "This book is hers"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["cat", "this", "my", "is"],
+                "solution": "This is my cat"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["are", "papers", "yours", "these"],
+                "solution": "These papers are yours"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["our", "house", "is", "this"],
+                "solution": "This is our house"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["his", "this", "is", "jacket"],
+                "solution": ["This is his jacket", "This jacket is his"]
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["her", "them", "phone", "I", "number", "gave"],
+                "solution": "I gave them her phone number"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": ["Complete the sentence with the correct demonstrative pronoun"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} pencil in my hand is mine",
+                "options": [],
+                "solution": "This"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} dogs over there are John's",
+                "options": [],
+                "solution": "Those"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "[On the telephone] Hello, {{GAP}} is Katie",
+                "options": [],
+                "solution": "this"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I like {{GAP}} cookies here on this plate",
+                "options": [],
+                "solution": "these"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Don't do {{GAP}}! It's very noisy!",
+                "options": [],
+                "solution": "that"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Can I see {{GAP}} trousers over there?",
+                "options": [],
+                "solution": "those"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": [
+            "Complete the sentence with the correct reflexive pronoun",
+            "Valid options: {{MARK}}myself{{/MARK}} {{MARK}}yourself{{/MARK}} {{MARK}}yourselves{{/MARK}} {{MARK}}himself{{/MARK}} {{MARK}}herself{{/MARK}} {{MARK}}itself{{/MARK}} {{MARK}}ourselves{{/MARK}} {{MARK}}themselves{{/MARK}} {{MARK}}each other{{/MARK}}"
+        ],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "You and Sam can do the exercise {{GAP}}",
+                "options": [],
+                "solution": "yourselves"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Kim kissed Tom. Tom kissed Kim. They kissed {{GAP}}",
+                "options": [],
+                "solution": "each other"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He did his homework {{GAP}}",
+                "options": [],
+                "solution": "himself"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We can make dinner {{GAP}}",
+                "options": [],
+                "solution": "ourselves"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The dog just hurt {{GAP}} on that rock",
+                "options": [],
+                "solution": "itself"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "She taught {{GAP}} to play the piano",
+                "options": [],
+                "solution": "herself"
+            }
+        ]
+    }
+]

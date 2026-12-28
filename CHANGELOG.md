@@ -1,6 +1,7 @@
-# 2.3.0
+# 2.3.1
 - `CORE` Updated, refactored, and standardized code for the practice module test mode (#2)
 - `PRACTICE MODULE` Released full version for the exercises and exam modes (#9) (#10)
+- `CONTENT` `PRACTICE` Merged pronoun exercises and added a pronouns test (#1)
 
 # 2.2.6
 - `CORE` Revamped Notebar and issue selector styles (#2)
