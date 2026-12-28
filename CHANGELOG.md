@@ -1,5 +1,5 @@
 # 2.3.0
-- `CORE` Updated, refactored, and standardized code for the Practice module test mode (#2)
+- `CORE` Updated, refactored, and standardized code for the practice module test mode (#2)
 - `PRACTICE MODULE` Released full version for the exercises and exam modes (#9) (#10)
 
 # 2.2.6
