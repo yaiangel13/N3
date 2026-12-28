@@ -2,6 +2,9 @@ gMENU_MODULE.gMENU.levels.push({
     id: 'vocabulary',
     title: 'N3 - Vocabulary block',
     nav: [
+        {id: 'expressions', title: 'Vocabulary & Expressions', issues: [
+            {title: 'Vocabulary and Useful Expressions', type: gMENU_MODULE.cATTR_NOTE, file: 'expressions'}
+        ]},
         {id: 'numbers', title: 'Numbers', issues: [
             {title: 'Cardinal Numbers', type: gMENU_MODULE.cATTR_NOTE, file: 'cardinal'},
             {title: 'Ordinal Numbers', type: gMENU_MODULE.cATTR_NOTE, file: 'ordinal'}
@@ -12,10 +15,10 @@ gMENU_MODULE.gMENU.levels.push({
         {id: 'time', title: 'Time', issues: [
             {title: 'Time', type: gMENU_MODULE.cATTR_NOTE, file: 'time'}
         ]},
-        {id: 'christmas', title: 'Christmas Vocabulary', issues: [
-            {title: 'Christmas Vocabulary', type: gMENU_MODULE.cATTR_NOTE, file: 'christmas'}
+        {id: 'christmas', title: 'Christmas', issues: [
+            {title: 'Christmas', type: gMENU_MODULE.cATTR_NOTE, file: 'christmas'}
         ]},
-        {id: 'travel', title: 'Travel Vocabulary', issues: [
+        {id: 'travel', title: 'Travel', issues: [
             {title: 'Greetings and Introductions', type: gMENU_MODULE.cATTR_NOTE, file: 'greetings'},
             {title: 'At the Airport', type: gMENU_MODULE.cATTR_NOTE, file: 'airport'},
             {title: 'Directions and Transportation', type: gMENU_MODULE.cATTR_NOTE, file: 'directions'},
@@ -27,9 +30,6 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'In a Store', type: gMENU_MODULE.cATTR_NOTE, file: 'store'},
             {title: 'Clothing Shop Assistant', type: gMENU_MODULE.cATTR_NOTE, file: 'clothing'},
             {title: 'Greengrocer', type: gMENU_MODULE.cATTR_NOTE, file: 'greengrocer'}
-        ]},
-        {id: 'expressions', title: 'Vocabulary & Expressions', issues: [
-            {title: 'Vocabulary and Useful Expressions', type: gMENU_MODULE.cATTR_NOTE, file: 'expressions'}
         ]},
         {id: 'office', title: 'Office', issues: [
             {title: 'Speaking on the Telephone', type: gMENU_MODULE.cATTR_NOTE, file: 'speak_phone'},

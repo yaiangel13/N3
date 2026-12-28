@@ -552,7 +552,7 @@ select, ::picker(select) {
     border: none;
     background-color: var(--v_n3_blue);
     border-radius: 15px;
-    max-height: calc(6 * 34px);
+    max-height: calc(10 * 34px);
     overflow-y: auto;
     width: 350px;
 }
@@ -620,4 +620,27 @@ select:open, select:hover, option:hover {
 
 option::checkmark {
     content: none;
+}
+/* table style */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td {
+    padding: 5px 0px 0px 10px;
+    text-align: left;
+    width: 25%;
+}
+
+tr:not(:last-child) td {
+    border-bottom: 1px solid var(--v_n3_blue);
+}
+
+td:nth-child(2) {
+    border-right: 1px solid var(--v_n3_blue);
+}
+
+tr:nth-child(odd) {
+    background-color: rgb(from var(--v_n3_blue) r g b / 15%);
 }

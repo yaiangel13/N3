@@ -1,3 +1,6 @@
+# 2.4.0
+- `CORE` Revamped note structure and added vocabulary tables (#2)
+
 # 2.3.1
 - `CORE` Updated, refactored, and standardized code for the practice module test mode (#2)
 - `PRACTICE MODULE` Released full version for the exercises and exam modes (#9) (#10)
