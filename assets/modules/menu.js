@@ -416,6 +416,8 @@ let gMENU_MODULE = {
                                     break;
                                 case this.cATTR_TEST:
                                 case this.cATTR_EXERCISE:
+                                    $v('#aside>#' + vNavID).addClass('practice');
+                                    break;
                                 case this.cATTR_FLASHCARD:
                                 case this.cATTR_NOTE:
                                 case this.cATTR_NAV:

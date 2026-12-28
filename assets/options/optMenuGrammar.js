@@ -2,7 +2,7 @@ gMENU_MODULE.gMENU.levels.push({
     id: 'grammar',
     title: 'N3 - Grammar block',
     nav: [
-        {id: 'pronouns', title: 'Pronouns', issues: [
+        {id: 'pronouns', title: 'Pronouns', attributes: [gMENU_MODULE.cATTR_EXERCISE], issues: [
             {title: 'Personal Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'personal'},
             {title: 'Possessive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'possessives'},
             {title: 'Demonstrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demonstrative'},
