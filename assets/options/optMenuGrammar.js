@@ -2,16 +2,12 @@ gMENU_MODULE.gMENU.levels.push({
     id: 'grammar',
     title: 'N3 - Grammar block',
     nav: [
-        {id: 'pronouns', title: 'Pronouns', attributes: [gMENU_MODULE.cATTR_EXERCISE], issues: [
-            {title: 'Personal Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'personal'},
-            {title: 'Possessive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'possessives'},
-            {title: 'Demonstrative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demonstrative'},
-            {title: 'Reflexive Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'reflexive'},
+        {id: 'basic', title: 'Basic grammar', attributes: [gMENU_MODULE.cATTR_EXERCISE], issues: [
+            {title: 'Personal & possessive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'personal_possessive'},
+            {title: 'Demostrative & reflexive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demostrative_reflexive'},
+            {title: 'Quantifiers, indefinite & relative pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quanti_indef_rela'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_pronouns'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_TEST, file: 'ts_pronouns', limit: 10},
-            {title: 'Quantifiers Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quantifiers'},
-            {title: 'Indefinite Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},
-            {title: 'Relative Pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'relative'}
         ]},
         {id: 'articles', title: 'Articles', issues: [
             {title: 'Definite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'definite'},

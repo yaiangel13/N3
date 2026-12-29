@@ -628,20 +628,25 @@ option::checkmark {
 /* table style */
 table {
     border-collapse: collapse;
+    table-layout: fixed;
     width: 100%;
 }
 
 td {
+    overflow-wrap: anywhere;
     padding: 5px 0px 0px 10px;
     text-align: left;
-    width: 25%;
 }
 
 tr:not(:last-child) td {
     border-bottom: 1px solid var(--v_n3_blue);
 }
 
-td:nth-child(2) {
+table:not([data-cols="2"]):not([data-cols="3"]) td:nth-child(2) {
+    border-right: 1px solid var(--v_n3_blue);
+}
+
+table[data-cols="3"] td:nth-child(1) {
     border-right: 1px solid var(--v_n3_blue);
 }
 
