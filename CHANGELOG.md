@@ -1,6 +1,8 @@
-# 2.4.3
+# 2.4.4
 - `CORE` Revamped note structure and added vocabulary tables (#2)
-- `MENU MODULE` Reorganized the reading menu, basic-level grammar structure, and practice tag (#2)
+- `MENU MODULE` Reorganized the reading menu, basic-level grammar structure, and practice tags (#2)
+- `PRACTICE MODULE` Updated parser to support valid empty responses (#2)
+- `CONTENT` `PRACTICE` Updated pronouns exercises and test; added articles exercises and test (#1)
 
 # 2.3.1
 - `CORE` Updated, refactored, and standardized code for the practice module test mode (#2)

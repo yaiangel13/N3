@@ -102,7 +102,7 @@
                 "writeable": false,
                 "sortable": false,
                 "statement": "This is your bike. This bike is {{GAP}}",
-                "options": ["you", "your", "yous", "yours"],
+                "options": ["you", "your", "yours", "my"],
                 "solution": "yours"
             },
             {
@@ -110,7 +110,7 @@
                 "sortable": false,
                 "statement": "This is {{GAP}} dog. This dog is hers",
                 "options": ["her", "his", "hers", "she"],
-                "solution": "hers"
+                "solution": "her"
             },
             {
                 "writeable": false,
@@ -171,7 +171,14 @@
             {
                 "writeable": false,
                 "sortable": false,
-                "statement": "They can help {{GAP}}",
+                "statement": "They didn't want to rely on anyone else, so they decided to help {{GAP}}",
+                "options": ["yourselves", "itself", "themselves", "each other"],
+                "solution": "each other"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The buffet is ready; they can serve {{GAP}}",
                 "options": ["yourselves", "itself", "themselves", "each other"],
                 "solution": "themselves"
             },
@@ -223,6 +230,76 @@
                 "statement": "That dog just bit {{GAP}}",
                 "options": ["itself", "himself", "herself", "myself"],
                 "solution": "itself"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Where is David? {{GAP}} is at home",
+                "options": ["His", "She", "He", "Him"],
+                "solution": "He"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Can you help {{GAP}}?",
+                "options": ["me", "I", "we", "they"],
+                "solution": "me"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Where is the book? {{GAP}} is on the table",
+                "options": ["He", "It", "She", "{{-}}"],
+                "solution": "It"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} house is blue",
+                "options": ["You", "It", "Yours", "Your"],
+                "solution": "Your"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "These seats are {{GAP}}",
+                "options": ["theirs", "them", "they", "their"],
+                "solution": "theirs"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Whose bike is it? It is {{GAP}}",
+                "options": ["Sarah", "she", "Sarah's", "of Sarah"],
+                "solution": "Sarah's"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I like {{GAP}} book",
+                "options": ["this", "those", "these", "{{-}}"],
+                "solution": "this"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} seats are ours",
+                "options": ["That", "This", "{{-}}", "Those"],
+                "solution": "Those"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Did you paint the house? Yes, we painted the house {{GAP}}",
+                "options": ["yourselves", "ourselves", "ourself", "itself"],
+                "solution": "ourselves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Alice and Paul see {{GAP}} everyday",
+                "options": ["themselves", "themself", "yourselves", "each other"],
+                "solution": "each other"
             }
         ]
     },
@@ -239,27 +316,27 @@
                 "sortable": true,
                 "statement": null,
                 "options": ["give", "I", "book", "to", "you", "the"],
-                "solution": "I give the book to you"
+                "solution": ["I give the book to you", "I give you the book"]
             },
             {
                 "writeable": true,
                 "sortable": true,
                 "statement": null,
                 "options": ["apples", "him", "gives", "she", "to", "the"],
-                "solution": "She gives the apples to him"
+                "solution": ["She gives the apples to him", "She gives him the apples"]
             },
             {
                 "writeable": true,
                 "sortable": true,
                 "statement": null,
                 "options": ["with", "they", "us", "television", "watch"],
-                "solution": "They watch television with us"
+                "solution": ["They watch television with us", "With us they watch television"]
             },
             {
                 "writeable": true,
                 "sortable": true,
                 "statement": null,
-                "options": ["?", "know", "you" , "do", "him"],
+                "options": ["?", "know", "you", "do", "him"],
                 "solution": "Do you know him?"
             },
             {
@@ -316,7 +393,7 @@
                 "sortable": true,
                 "statement": null,
                 "options": ["her", "them", "phone", "I", "number", "gave"],
-                "solution": "I gave them her phone number"
+                "solution": ["I gave them her phone number", "I gave her phone number to them"]
             }
         ]
     },
@@ -347,7 +424,7 @@
                 "sortable": false,
                 "statement": "[On the telephone] Hello, {{GAP}} is Katie",
                 "options": [],
-                "solution": "this"
+                "solution": "This"
             },
             {
                 "writeable": true,

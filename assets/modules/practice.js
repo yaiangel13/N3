@@ -13,7 +13,7 @@
  *                 "writeable": false,               // boolean     | True if the question requires a writing space (false = multiple-choice)
  *                 "sortable": false,                // boolean     | True if the question requires sorting gapped texts (REQUIRES writeable: true)
  *                 "statement": "statement",         // text | null | Individual question prompt, sentence, or gapped text to fill in (null if sortable: true)
- *                 "options": ["A", "B", "C", "D"],  // text array  | Multiple-choice options or gapped text fragments to order
+ *                 "options": ["A", "B", "C", "D"],  // text array  | Multiple-choice options or gapped text fragments to order (supports {{-}})
  *                 "solution": "solution"            // text        | Expected answer, ordered sequence, or explanation for the question
  *             }
  *         ]
@@ -350,11 +350,11 @@ let gPRACTICE_MODULE = {
                                     attrs: [
                                         {attr: 'type', value: 'radio'},
                                         {attr: 'name', value: pIdxBlock + '-' + pIdxQuestion},
-                                        {attr: 'value', value: pOption},
+                                        {attr: 'value', value: pOption.replaceAll('{{-}}','-')},
                                         {attr: 'data-context', value: 'option'},
                                         {attr: 'data-deep', value: pIdxBlock + '-' + pIdxQuestion + '-' + pIdxOption}
                                     ],
-                                    innerHTML: pOption
+                                    innerHTML: pOption.replaceAll('{{-}}','[NO WORD]')
                                 });
 
                                 var vRadioLabel = $v().createElement({
@@ -364,7 +364,7 @@ let gPRACTICE_MODULE = {
                                         {attr: 'data-context', value: 'label'},
                                         {attr: 'data-deep', value: pIdxBlock + '-' + pIdxQuestion + '-' + pIdxOption}
                                     ],
-                                    innerHTML: pOption
+                                    innerHTML: pOption.replaceAll('{{-}}','[NO WORD]')
                                 });
                                 $v('#' + vBlockID + '-question-wrapper>#' + vQuestionID + '-block').appendChilds([vRadioOption, vRadioLabel]);
                             });
@@ -403,7 +403,7 @@ let gPRACTICE_MODULE = {
                                     {attr: 'data-context', value: 'gap'},
                                     {attr: 'data-deep', value: pIdxBlock + '-' + pIdxQuestion + '-' + pIdxOption}
                                 ],
-                                innerHTML: pOption
+                                innerHTML: pOption.replaceAll('{{-}}','[NO WORD]')
                             });
                             $v('#' + vBlockID + '-question-wrapper>#' + vQuestionID + '-block>li[data-context="gap-container"][data-deep="' +
                                 pIdxBlock + '-' + pIdxQuestion + '"]').appendChilds(vQuestionGap);

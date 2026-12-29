@@ -3,15 +3,17 @@ gMENU_MODULE.gMENU.levels.push({
     title: 'N3 - Grammar block',
     nav: [
         {id: 'basic', title: 'Basic grammar', attributes: [gMENU_MODULE.cATTR_EXERCISE], issues: [
-            {title: 'Personal & possessive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'personal_possessive'},
-            {title: 'Demostrative & reflexive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'demostrative_reflexive'},
-            {title: 'Quantifiers, indefinite & relative pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'quanti_indef_rela'},
+            {title: 'Personal & possessive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_pers_poss'},
+            {title: 'Demonstrative & reflexive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_demons_reflex'},
+            {title: 'Quantifiers, indefinite & relative pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_quanti_indef_rela'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_pronouns'},
-            {title: 'Pronouns', type: gMENU_MODULE.cATTR_TEST, file: 'ts_pronouns', limit: 10},
+            {title: 'Pronouns', type: gMENU_MODULE.cATTR_TEST, file: 'ts_pronouns', limit: 15},
         ]},
         {id: 'articles', title: 'Articles', issues: [
             {title: 'Definite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'definite'},
-            {title: 'Indefinite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'}
+            {title: 'Indefinite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},
+            {title: 'Articles', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_articles'},
+            {title: 'Articles', type: gMENU_MODULE.cATTR_TEST, file: 'ts_articles', limit: 10}
         ]},
         {id: 'nouns', title: 'Nouns', issues: [
             {title: 'Basic Nouns', type: gMENU_MODULE.cATTR_NOTE, file: 'nouns'},

@@ -1,0 +1,344 @@
+[
+    {
+        "title": "Gapped sentence",
+        "statement": ["Complete the sentence with the correct article. Use \"-\" if no article is needed"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "That is {{GAP}} restaurant I like best",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "This is {{GAP}} Pacific Ocean",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Put your name at {{GAP}} top of the page please",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He goes to {{GAP}} work every day at 8 o'clock",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "My parents watch {{GAP}} television every night after dinner",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I love {{GAP}} chocolate",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "She is {{GAP}} tallest girl in the class",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I go to {{GAP}} school by bus",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I like the one in {{GAP}} middle",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "They live in {{GAP}} United States",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Do you remember {{GAP}} hotel we loved in New York?",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Do you like {{GAP}} coffee?",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "My father is {{GAP}} doctor",
+                "options": [],
+                "solution": "a"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "My mother is {{GAP}} architect",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "My sister goes to {{GAP}} university in the north",
+                "options": [],
+                "solution": "a"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "There is {{GAP}} hotel near here",
+                "options": [],
+                "solution": "a"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He is {{GAP}} honest person",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Have you got {{GAP}} umbrella?",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Can I have {{GAP}} apple?",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I have {{GAP}} green apple",
+                "options": [],
+                "solution": "a"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I will have {{GAP}} cup of tea",
+                "options": [],
+                "solution": "a"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "There is {{GAP}} excellent film at the cinema",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Can you give me {{GAP}} example?",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The train will arrive in {{GAP}} hour",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We usually take {{GAP}} train to the city center",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "She prefers {{GAP}} dark chocolate over milk chocolate",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The flight leaves from {{GAP}} bottom of the terminal",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He arrives at {{GAP}} office before 9 a.m.",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Her brother is studying economics at {{GAP}} university, so he rarely comes home on weekdays",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We met outside {{GAP}} university where my brother gives lectures",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "After a twelve-hour shift, she went straight to {{GAP}} bed",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He had to stay in {{GAP}} hospital for three days after the operation",
+                "options": [],
+                "solution": "-"
+            }
+        ]
+    },
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct word to fill the gap"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "What is {{GAP}} name of the hotel?",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "the"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "She works in {{GAP}} local hospital as a nurse",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "a"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I like to eat {{GAP}} apples",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "New York is in {{GAP}} United States",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "the"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I am {{GAP}} Republican",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "a"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We go to the supermarket on {{GAP}} Saturdays",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "He has {{GAP}} red bike",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "a"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I want {{GAP}} orange and two apples",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "an"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Her father is {{GAP}} architect",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "an"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We live in {{GAP}} house",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "a"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} house is small",
+                "options": ["The", "A", "An", "{{-}}"],
+                "solution": "The"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "He visits his grandparents on {{GAP}} Sundays",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "She couldn't take the call because she was still at {{GAP}} work",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "They decided to spend {{GAP}} weekend at home rather than travel",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            }
+        ]
+    }
+]

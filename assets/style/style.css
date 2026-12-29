@@ -143,6 +143,7 @@ body::after {
     background: var(--v_lightGrey);
     border-radius: 15px;
     margin: 5px;
+    min-height: 27.5px;
     padding: 10px; 
 }
 
@@ -307,7 +308,9 @@ body::after {
 }
 
 .menu_icon, select .menu_icon {
-    height: 23px;
+    border-radius: 5px;
+    height: 25px;
+    padding: 2px;
 }
 
 .logo {
@@ -392,7 +395,7 @@ h4 {
 }
 
 /* tags */
-.beta::after, .practice::after, .cambridge::after {
+.beta::after, .cambridge::after, .icon-tag {
     background: var(--v_red);
     border: 1px solid var(--v_grey);
     border-radius: 5px;
@@ -407,10 +410,6 @@ h4 {
     content: 'BETA';
 }
 
-.practice::after {
-    content: 'PRACTICE';
-}
-
 .cambridge.cam_reading::after {
     content: 'READING: PART ' attr(data-part);;
 }
@@ -422,6 +421,13 @@ h4 {
 }
 .cambridge.cam_speaking::after {
     content: 'SPEAKING: PART ' attr(data-part);;
+}
+
+.icon-tag {
+    background: var(--v_purple);
+    height: 18px;
+    margin-left: 5px;
+    padding: 2px;
 }
 
 .disabled {

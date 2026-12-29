@@ -297,6 +297,16 @@ let gMENU_MODULE = {
     },
 
     //content functionality
+    addIconTag: function (pTargetID, pIcon) {
+        var vIconTag = $v().createElement({
+            label: 'img',
+            classes: ['icon','menu_icon','icon-tag'],
+            attrs: [{attr: 'src', value: pIcon}, {attr: 'alt', value: pIcon.split('/').pop().split('.')[0]}]
+        });
+
+        $v(pTargetID).appendChilds(vIconTag);
+    },
+
     loadContentEvent: function (pEvent) {
         var vTriggerID = pEvent.currentTarget.id;
         var vContext = $v('#' + vTriggerID).attr('data-context');
@@ -416,8 +426,6 @@ let gMENU_MODULE = {
                                     break;
                                 case this.cATTR_TEST:
                                 case this.cATTR_EXERCISE:
-                                    $v('#aside>#' + vNavID).addClass('practice');
-                                    break;
                                 case this.cATTR_FLASHCARD:
                                 case this.cATTR_NOTE:
                                 case this.cATTR_NAV:
@@ -433,6 +441,41 @@ let gMENU_MODULE = {
                     //set issues
                     if (pNav.issues != undefined && pNav.issues.length != 0) {
                         $v('#aside>#' + vNavID).attr('data-issues', 'true');
+
+                        var vHasEx = false;
+                        var vHasTs = false;
+                        var vHasFs = false;
+
+                        pNav.issues.forEach(pIssue => {
+                            switch (pIssue.type) {
+                                case this.cATTR_TEST:
+                                    vHasTs = true;
+                                    break;
+                                case this.cATTR_EXERCISE:
+                                    vHasEx = true;
+                                    break;
+                                case this.cATTR_FLASHCARD:
+                                    vHasFs = true;
+                                    break;
+                                case this.cATTR_NOTE:
+                                default:
+                                    //nothing to render
+                                    break;
+                            }
+
+                            if (vHasEx && vHasTs && vHasFs) return; //if all tags active exit
+                        });
+
+                        var vIconTagWrapper = $v().createElement({
+                            label: 'div',
+                            attrs: [{attr: 'data-context', value: 'tag-wrapper'}]
+                        });
+
+                        $v('#aside>#' + vNavID).appendChilds(vIconTagWrapper);
+
+                        if (vHasEx) this.addIconTag('#aside>#' + vNavID + '>div[data-context="tag-wrapper"]', this.cICON_EXERCISE);
+                        if (vHasTs) this.addIconTag('#aside>#' + vNavID + '>div[data-context="tag-wrapper"]', this.cICON_TEST);
+                        if (vHasFs) this.addIconTag('#aside>#' + vNavID + '>div[data-context="tag-wrapper"]', this.cICON_FLASHCARD);
                     }
                 });
             }

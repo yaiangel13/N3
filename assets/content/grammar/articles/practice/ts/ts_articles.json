@@ -1,0 +1,162 @@
+[
+    {
+        "title": "Gapped sentence",
+        "statement": ["Complete the sentence with the correct article. Use \"-\" if no article is needed"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Her brother is studying economics at {{GAP}} university, so he rarely comes home on weekdays",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We met outside {{GAP}} university where my brother gives lectures",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "After a twelve-hour shift, she went straight to {{GAP}} bed",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He had to stay in {{GAP}} hospital for three days after the operation",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He is {{GAP}} honest person",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "My sister goes to {{GAP}} university in the north",
+                "options": [],
+                "solution": "a"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The train will arrive in {{GAP}} hour",
+                "options": [],
+                "solution": "an"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "She prefers {{GAP}} dark chocolate over milk chocolate",
+                "options": [],
+                "solution": "-"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "That is {{GAP}} restaurant I like best",
+                "options": [],
+                "solution": "the"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The flight leaves from {{GAP}} bottom of the terminal",
+                "options": [],
+                "solution": "the"
+            }
+        ]
+    },
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct word to fill the gap"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "She works in {{GAP}} local hospital as a nurse",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "a"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "She couldn't take the call because she was still at {{GAP}} work",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "They decided to spend {{GAP}} weekend at home rather than travel",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "What is {{GAP}} name of the hotel?",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "the"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "New York is in {{GAP}} United States",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "the"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I am {{GAP}} Republican",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "a"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We go to the supermarket on {{GAP}} Saturdays",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I like to eat {{GAP}} apples",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "{{GAP}} house is small",
+                "options": ["The", "A", "An", "{{-}}"],
+                "solution": "The"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Her father is {{GAP}} architect",
+                "options": ["the", "a", "an", "{{-}}"],
+                "solution": "an"
+            }
+        ]
+    }
+]
