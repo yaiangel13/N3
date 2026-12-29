@@ -5,7 +5,8 @@ gMENU_MODULE.gMENU.levels.push({
         {id: 'basic', title: 'Basic grammar', attributes: [gMENU_MODULE.cATTR_EXERCISE], issues: [
             {title: 'Pronouns: Personal & possessive', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_pers_poss'},
             {title: 'Pronouns: Demonstrative & reflexive', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_demons_reflex'},
-            {title: 'Pronouns: Quantifiers, indefinite & relative', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_quanti_indef_rela'},
+            {title: 'Pronouns: Quantifiers', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_quanti'},
+            {title: 'Pronouns: Indefinite & relative', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_indef_rela'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_pronouns'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_TEST, file: 'ts_pronouns', limit: 15},
         ]},
