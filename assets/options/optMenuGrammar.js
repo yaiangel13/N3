@@ -3,9 +3,9 @@ gMENU_MODULE.gMENU.levels.push({
     title: 'N3 - Grammar block',
     nav: [
         {id: 'basic', title: 'Basic grammar', attributes: [gMENU_MODULE.cATTR_EXERCISE], issues: [
-            {title: 'Personal & possessive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_pers_poss'},
-            {title: 'Demonstrative & reflexive pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_demons_reflex'},
-            {title: 'Quantifiers, indefinite & relative pronouns', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_quanti_indef_rela'},
+            {title: 'Pronouns: Personal & possessive', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_pers_poss'},
+            {title: 'Pronouns: Demonstrative & reflexive', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_demons_reflex'},
+            {title: 'Pronouns: Quantifiers, indefinite & relative', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_quanti_indef_rela'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_pronouns'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_TEST, file: 'ts_pronouns', limit: 15},
         ]},
