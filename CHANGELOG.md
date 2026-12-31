@@ -1,4 +1,4 @@
-# 2.4.6
+# 2.4.7
 - `CORE` Revamped note structure and added vocabulary tables (#2)
 - `MENU MODULE` Reorganized the reading menu, basic-level grammar structure, and practice tags (#2)
 - `PRACTICE MODULE` Updated parser to support valid empty responses (#2)

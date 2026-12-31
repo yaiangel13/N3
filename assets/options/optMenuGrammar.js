@@ -9,23 +9,12 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Pronouns: Indefinite & relative', type: gMENU_MODULE.cATTR_NOTE, file: 'pronoun_indef_rela'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_pronouns'},
             {title: 'Pronouns', type: gMENU_MODULE.cATTR_TEST, file: 'ts_pronouns', limit: 15},
-        ]},
-        {id: 'articles', title: 'Articles', issues: [
-            {title: 'Definite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'definite'},
-            {title: 'Indefinite Article', type: gMENU_MODULE.cATTR_NOTE, file: 'indefinite'},
+            {title: 'Articles: Definite & indefinite', type: gMENU_MODULE.cATTR_NOTE, file: 'article_def_indef'},
             {title: 'Articles', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_articles'},
-            {title: 'Articles', type: gMENU_MODULE.cATTR_TEST, file: 'ts_articles', limit: 10}
-        ]},
-        {id: 'nouns', title: 'Nouns', issues: [
-            {title: 'Basic Nouns', type: gMENU_MODULE.cATTR_NOTE, file: 'nouns'},
-            {title: 'Proper Nouns', type: gMENU_MODULE.cATTR_NOTE, file: 'proper'},
-            {title: 'Countable and Uncontable Nouns', type: gMENU_MODULE.cATTR_NOTE, file: 'countable'},
-            {title: 'There Be', type: gMENU_MODULE.cATTR_NOTE, file: 'there_be'}
-        ]},
-        {id: 'adjectives', title: 'Adjectives', issues: [
-            {title: 'Adjectives', type: gMENU_MODULE.cATTR_NOTE, file: 'adjectives'}
-        ]},
-        {id: 'adverbs', title: 'Adverbs', issues: [
+            {title: 'Articles', type: gMENU_MODULE.cATTR_TEST, file: 'ts_articles', limit: 10},
+            {title: 'Nouns: Basic & proper', type: gMENU_MODULE.cATTR_NOTE, file: 'nouns_basic_proper'},
+            {title: 'Nouns: Countable & there be', type: gMENU_MODULE.cATTR_NOTE, file: 'nouns_count_there_be'},
+            {title: 'Adjectives', type: gMENU_MODULE.cATTR_NOTE, file: 'adjectives'},
             {title: 'Adverbs', type: gMENU_MODULE.cATTR_NOTE, file: 'adverbs'}
         ]},
         {id: 'preposition', title: 'Prepositions', issues: [
