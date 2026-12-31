@@ -1,0 +1,143 @@
+[
+    {
+        "title": "Word formation",
+        "statement": ["Write the plural form of each noun"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}wife{{/MARK}}",
+                "options": [],
+                "solution": "wives"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}fish{{/MARK}}",
+                "options": [],
+                "solution": "fish"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}child{{/MARK}}",
+                "options": [],
+                "solution": "children"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}woman{{/MARK}}",
+                "options": [],
+                "solution": "women"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}church{{/MARK}}",
+                "options": [],
+                "solution": "churches"
+            }
+        ]
+    },
+    {
+        "title": "Multiple-choice",
+        "statement": [
+            "Choose the correct option to complete each item (plurals, usage in context, and countable vs. uncountable)"
+        ],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}mouse{{/MARK}}",
+                "options": ["mouses", "mouse", "mices", "mice"],
+                "solution": "mice"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}leaf{{/MARK}}",
+                "options": ["leaves", "leave", "leaf", "leafs"],
+                "solution": "leaves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}sheep{{/MARK}}",
+                "options": ["sheep", "sheeps", "shoop", "ship"],
+                "solution": "sheep"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}tomato{{/MARK}}",
+                "options": ["tomato", "tomatos", "tomatoes", "tomates"],
+                "solution": "tomatoes"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Mr. Brown is the {{GAP}} Director of the company",
+                "options": ["financial", "Financial"],
+                "solution": "financial"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We always go running on Saturday {{GAP}}",
+                "options": ["Mornings", "mornings"],
+                "solution": "mornings"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Can I have some more {{GAP}}, please?",
+                "options": ["meats", "meat"],
+                "solution": "meat"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "There are too many {{GAP}} in this soup",
+                "options": ["potato", "potatoes"],
+                "solution": "potatoes"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Classify as countable or uncountable: {{MARK}}bottle of wine{{/MARK}}",
+                "options": ["countable", "uncountable"],
+                "solution": "countable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Classify as countable or uncountable: {{MARK}}information{{/MARK}}",
+                "options": ["countable", "uncountable"],
+                "solution": "uncountable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Classify as countable or uncountable: {{MARK}}loaf of bread{{/MARK}}",
+                "options": ["countable", "uncountable"],
+                "solution": "countable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Classify as countable or uncountable: {{MARK}}sugar{{/MARK}}",
+                "options": ["countable", "uncountable"],
+                "solution": "uncountable"
+            }
+        ]
+    }
+]

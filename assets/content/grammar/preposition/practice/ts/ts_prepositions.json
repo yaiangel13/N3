@@ -1,0 +1,162 @@
+[
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct word to fill the gap"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I'm going to Mexico City {{GAP}} this weekend",
+                "options": ["at", "on", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The rain started {{GAP}} the football match. They had to stop the game",
+                "options": ["before", "after", "during", "for"],
+                "solution": "during"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "They lived in China {{GAP}} three years",
+                "options": ["for", "during", "in", "since"],
+                "solution": "for"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The page number is {{GAP}} the top of the page",
+                "options": ["above", "on", "at", "in"],
+                "solution": "at"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Her birthday is {{GAP}} the 1st of January",
+                "options": ["in", "on", "at", "{{-}}"],
+                "solution": "on"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We will arrive {{GAP}} 15 minutes",
+                "options": ["at", "to", "on", "in"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "You must walk {{GAP}} the bridge",
+                "options": ["into", "across", "down", "along"],
+                "solution": "across"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "That woman going {{GAP}} the supermarket is my mother",
+                "options": ["into", "onto", "across", "off"],
+                "solution": "into"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "What did Jenny say {{GAP}}?",
+                "options": ["towards you", "by you", "to you", "you"],
+                "solution": "to you"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The dog jumped {{GAP}} the wall",
+                "options": ["across", "in", "through", "over"],
+                "solution": "over"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": ["Complete the sentence with the correct preposition"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Please sign {{GAP}} the bottom of this page",
+                "options": [],
+                "solution": "at"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The conference starts {{GAP}} January 12th",
+                "options": [],
+                "solution": "on"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Come and sit {{GAP}} me",
+                "options": [],
+                "solution": ["next to", "by", "beside"]
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "There is a painting on the wall {{GAP}} the sofa",
+                "options": [],
+                "solution": "above"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We are having a conversation face to face. We are standing {{GAP}} each other",
+                "options": [],
+                "solution": "opposite"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He lived in that house {{GAP}} 20 years",
+                "options": [],
+                "solution": "for"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "You need to brush your teeth {{GAP}} going to bed",
+                "options": [],
+                "solution": "before"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We drove {{GAP}} the tunnel",
+                "options": [],
+                "solution": "through"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He fell {{GAP}} his chair",
+                "options": [],
+                "solution": "off"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I love to walk {{GAP}} the sea",
+                "options": [],
+                "solution": "along"
+            }
+        ]
+    }
+]

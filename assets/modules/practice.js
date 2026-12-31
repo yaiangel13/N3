@@ -111,51 +111,15 @@ let gPRACTICE_MODULE = {
                 pBlock.questions.forEach((pQuestion, pIdxQuestion) => {
                     var vResponse = '';
                     //get selected radio or input typed
-                    if (!pQuestion.sortable) {
-                        if (!pQuestion.writeable) {
-                            vResponse = $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input:checked').value();
-                            
-                            if (vResponse == pQuestion.solution) {
-                                vSuccessTotal++;
-                                $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input:checked').addClass('success');
-                            } else {
-                                $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input:checked').addClass('fail');
-                                $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input[value="' + pQuestion.solution + '"]').addClass('success');
-                            }
+                    if (!pQuestion.writeable) {
+                        vResponse = $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input:checked').value();
+                        
+                        if (vResponse == pQuestion.solution) {
+                            vSuccessTotal++;
+                            $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input:checked').addClass('success');
                         } else {
-                            vResponse = $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input').value();
-
-                            if (vResponse.toLowerCase() == pQuestion.solution.toLowerCase()) {
-                                vSuccessTotal++;
-                                $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input').addClass('success');
-                            } else {
-                                $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input').addClass('fail');
-
-                                var vSolutionWrapper = $v().createElement({
-                                    label: 'div',
-                                    id: 'practiceBlq' + pIdxBlock + '-question' + pIdxQuestion + '-solutionWrapper',
-                                    classes: ['solutionWrapper']
-                                });
-                                var vSolutionText = $v().createElement({
-                                    label: 'span',
-                                    attrs: [{attr: 'data-deep', value: pIdxBlock + '-' + pIdxQuestion}],
-                                    innerHTML: 'Correct solution: '
-                                });
-                                var vCorrectSolution = $v().createElement({
-                                    label: 'span',
-                                    id: 'practiceBlq' + pIdxBlock + '-question' + pIdxQuestion + '-solution',
-                                    classes: ['success'],
-                                    attrs: [
-                                        {attr: 'data-context', value: 'input-solution'},
-                                        {attr: 'data-deep', value: pIdxBlock + '-' + pIdxQuestion}
-                                    ],
-                                    innerHTML: pQuestion.solution
-                                });
-                                $v('#practiceBlq' + pIdxBlock + '-question-wrapper>#practiceBlq' + pIdxBlock + '-question' + pIdxQuestion + '-block')
-                                    .appendChilds(vSolutionWrapper)
-                                $v('#practiceBlq' + pIdxBlock + '-question' + pIdxQuestion + '-solutionWrapper')
-                                    .appendChilds([vSolutionText, vCorrectSolution]);
-                            }
+                            $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input:checked').addClass('fail');
+                            $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input[value="' + pQuestion.solution + '"]').addClass('success');
                         }
                     } else {
                         vResponse = $v('div[data-deep="' + pIdxBlock + '-' + pIdxQuestion + '"]>input').value();
@@ -202,7 +166,6 @@ let gPRACTICE_MODULE = {
                                 .appendChilds([vSolutionLabel, vCorrectSolution]);
                         }
                     }
-                    
                 });
             });
             
@@ -337,6 +300,8 @@ let gPRACTICE_MODULE = {
                                 {attr: 'data-solution', value: pQuestion.solution}
                             ],
                             innerHTML: pQuestion.statement.replaceAll('{{GAP}}', '&nbsp;<span class="gap"></span>&nbsp;')
+                                            .replaceAll('{{MARK}}','<span class="md_code_line">')
+                                            .replaceAll('{{/MARK}}','</span>')
                         });
                         $v(' #' + vBlockID + '-question-wrapper>#' + vQuestionID + '-block').appendChilds(vQuestionStatement);
 

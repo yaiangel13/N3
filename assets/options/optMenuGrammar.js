@@ -14,6 +14,8 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Articles', type: gMENU_MODULE.cATTR_TEST, file: 'ts_articles', limit: 10},
             {title: 'Nouns: Basic & proper', type: gMENU_MODULE.cATTR_NOTE, file: 'nouns_basic_proper'},
             {title: 'Nouns: Countable & there be', type: gMENU_MODULE.cATTR_NOTE, file: 'nouns_count_there_be'},
+            {title: 'Nouns', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_nouns'},
+            {title: 'Nouns', type: gMENU_MODULE.cATTR_TEST, file: 'ts_nouns', limit: 13},
             {title: 'Adjectives', type: gMENU_MODULE.cATTR_NOTE, file: 'adjectives'},
             {title: 'Adverbs', type: gMENU_MODULE.cATTR_NOTE, file: 'adverbs'}
         ]},
@@ -21,7 +23,9 @@ gMENU_MODULE.gMENU.levels.push({
             {title: 'Basic Prepositions', type: gMENU_MODULE.cATTR_NOTE, file: 'basic'},
             {title: 'Prepositions of place', type: gMENU_MODULE.cATTR_NOTE, file: 'place'},
             {title: 'Prepositions of time', type: gMENU_MODULE.cATTR_NOTE, file: 'time'},
-            {title: 'Prepositions of movement', type: gMENU_MODULE.cATTR_NOTE, file: 'movement'}
+            {title: 'Prepositions of movement', type: gMENU_MODULE.cATTR_NOTE, file: 'movement'},
+            {title: 'Prepositions', type: gMENU_MODULE.cATTR_EXERCISE, file: 'ex_prepositions'},
+            {title: 'Prepositions', type: gMENU_MODULE.cATTR_TEST, file: 'ts_prepositions', limit: 12}
         ]},
         {id: 'sentence_structure', title: 'Sentence Structure', issues: [
             {title: 'Constructing sentences', type: gMENU_MODULE.cATTR_NOTE, file: 'constructing'},

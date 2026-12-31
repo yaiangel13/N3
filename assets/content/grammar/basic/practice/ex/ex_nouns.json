@@ -1,0 +1,391 @@
+[
+    {
+        "title": "Word formation",
+        "statement": ["Write the plural form of each noun"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}cake{{/MARK}}",
+                "options": [],
+                "solution": "cakes"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}church{{/MARK}}",
+                "options": [],
+                "solution": "churches"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}glass{{/MARK}}",
+                "options": [],
+                "solution": "glasses"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}wife{{/MARK}}",
+                "options": [],
+                "solution": "wives"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}fish{{/MARK}}",
+                "options": [],
+                "solution": "fish"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}month{{/MARK}}",
+                "options": [],
+                "solution": "months"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}child{{/MARK}}",
+                "options": [],
+                "solution": "children"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}wish{{/MARK}}",
+                "options": [],
+                "solution": "wishes"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}woman{{/MARK}}",
+                "options": [],
+                "solution": "women"
+            }
+        ]
+    },
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct plural form of each noun"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}city{{/MARK}}",
+                "options": ["citys", "cities", "city", "cites"],
+                "solution": "cities"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}man{{/MARK}}",
+                "options": ["men", "man", "mens", "mans"],
+                "solution": "men"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}box{{/MARK}}",
+                "options": ["box", "boxs", "boxes", "boxen"],
+                "solution": "boxes"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}foot{{/MARK}}",
+                "options": ["foot", "foots", "feet", "feels"],
+                "solution": "feet"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}mouse{{/MARK}}",
+                "options": ["mouses", "mouse", "mices", "mice"],
+                "solution": "mice"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}leaf{{/MARK}}",
+                "options": ["leaves", "leave", "leaf", "leafs"],
+                "solution": "leaves"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}sheep{{/MARK}}",
+                "options": ["sheep", "sheeps", "shoop", "ship"],
+                "solution": "sheep"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Plural of {{MARK}}tomato{{/MARK}}",
+                "options": ["tomato", "tomatos", "tomatoes", "tomates"],
+                "solution": "tomatoes"
+            }
+        ]
+    },
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct form to complete each sentence"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We decorate the {{GAP}} tree every December",
+                "options": ["Christmas", "christmas"],
+                "solution": "Christmas"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Mr. Brown is the {{GAP}} Director of the company",
+                "options": ["financial", "Financial"],
+                "solution": "financial"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We always go running on Saturday {{GAP}}",
+                "options": ["Mornings", "mornings"],
+                "solution": "mornings"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "My teacher's name is Alan and he speaks {{GAP}}",
+                "options": ["French", "french"],
+                "solution": "French"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I love swimming in the {{GAP}}",
+                "options": ["summer", "Summer"],
+                "solution": "summer"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We need some {{GAP}} to sit on",
+                "options": ["chair", "chairs"],
+                "solution": "chairs"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "How much {{GAP}} do you have in your wallet?",
+                "options": ["money", "monies"],
+                "solution": "money"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I'm going to buy {{GAP}} for the party",
+                "options": ["wine", "wines"],
+                "solution": "wine"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Can I have some more {{GAP}}, please?",
+                "options": ["meats", "meat"],
+                "solution": "meat"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "There are too many {{GAP}} in this soup",
+                "options": ["potato", "potatoes"],
+                "solution": "potatoes"
+            }
+        ]
+    },
+    {
+        "title": "Multiple-choice",
+        "statement": ["Classify each noun or phrase as countable or uncountable"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Tomato",
+                "options": ["countable", "uncountable"],
+                "solution": "countable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Wine",
+                "options": ["countable", "uncountable"],
+                "solution": "uncountable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Bread",
+                "options": ["countable", "uncountable"],
+                "solution": "uncountable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Newspaper",
+                "options": ["countable", "uncountable"],
+                "solution": "countable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Bottle of wine",
+                "options": ["countable", "uncountable"],
+                "solution": "countable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Information",
+                "options": ["countable", "uncountable"],
+                "solution": "uncountable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Loaf of bread",
+                "options": ["countable", "uncountable"],
+                "solution": "countable"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Sugar",
+                "options": ["countable", "uncountable"],
+                "solution": "uncountable"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": ["Complete the sentences with the correct form of {{MARK}}there be{{/MARK}} (no contractions)"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} any water?",
+                "options": [],
+                "solution": "Is there"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} any sugar in the coffee",
+                "options": [],
+                "solution": "There is not"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} any tomatoes in the salad",
+                "options": [],
+                "solution": "There are not"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} some wine in the glass",
+                "options": [],
+                "solution": "There is"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} any money in your wallet?",
+                "options": [],
+                "solution": "Is there"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} a problem with this phone",
+                "options": [],
+                "solution": "There is"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "{{GAP}} any vegetables in this recipe?",
+                "options": [],
+                "solution": "Are there"
+            }
+        ]
+    },
+    {
+        "title": "Sentence formation",
+        "statement": ["Put the words in order to form a correct sentence"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["any", "eggs", "there", "the", "in", "are", "fridge", "?"],
+                "solution": "Are there any eggs in the fridge?"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["is", "nearby", "restaurant", "nice", "there", "a"],
+                "solution": "There is a nice restaurant nearby"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["dining", "are", "chairs", "in", "room", "there", "three", "the"],
+                "solution": "There are three chairs in the dining room"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["hospital", "there", "this", "isn't", "a", "in", "town"],
+                "solution": "There isn't a hospital in this town"
+            },
+            {
+                "writeable": true,
+                "sortable": true,
+                "statement": null,
+                "options": ["here", "is", "bank", "there", "a", "near", "?"],
+                "solution": "Is there a bank near here?"
+            }
+        ]
+    }
+]

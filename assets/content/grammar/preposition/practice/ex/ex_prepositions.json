@@ -1,0 +1,442 @@
+[
+    {
+        "title": "Multiple-choice",
+        "statement": ["Choose the correct word to fill the gap"],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "There are many tourists {{GAP}} New York",
+                "options": ["in", "at", "to"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I met him {{GAP}} the South of Spain",
+                "options": ["on", "at", "in"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "My apartment is {{GAP}} the first floor",
+                "options": ["on", "at", "in"],
+                "solution": "on"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The meeting is {{GAP}} 3:30",
+                "options": ["on", "at", "in"],
+                "solution": "at"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I'm going to Mexico City {{GAP}} this weekend",
+                "options": ["at", "on", "{{-}}"],
+                "solution": "-"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We often go to the beach {{GAP}} the summer",
+                "options": ["in", "at", "on"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "My birthday is {{GAP}} the 10th of June",
+                "options": ["at", "on", "in"],
+                "solution": "on"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "His birthday is {{GAP}} May",
+                "options": ["at", "on", "in"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Every year I go home {{GAP}} Christmas",
+                "options": ["at", "on", "in"],
+                "solution": "at"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We are getting married {{GAP}} the spring",
+                "options": ["at", "in", "on"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The table is below the window. The window is {{GAP}} the table",
+                "options": ["behind", "above", "between", "by"],
+                "solution": "above"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Steve, Alex, David. Alex is {{GAP}} Steve and David",
+                "options": ["below", "next to", "by", "between"],
+                "solution": "between"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Steve, Alex, David. Alex is {{GAP}} Steve",
+                "options": ["between", "under", "next to", "behind"],
+                "solution": "next to"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Brenda is in front of Gina. Gina is {{GAP}} Brenda",
+                "options": ["above", "next to", "beside", "behind"],
+                "solution": "behind"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Your mouth is {{GAP}} your nose",
+                "options": ["under", "next to", "between", "opposite"],
+                "solution": "under"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Train A leaves at 11:00. Train B leaves at 12:00. The B train leaves {{GAP}} the A train",
+                "options": ["before", "after", "during", "for"],
+                "solution": "after"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Bus 1 arrives at 7:00. Bus 2 arrives at 5:00. Bus 2 arrives {{GAP}} Bus 1",
+                "options": ["before", "after", "during", "for"],
+                "solution": "before"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "She worked at the hotel {{GAP}} 5 years",
+                "options": ["before", "after", "during", "for"],
+                "solution": "for"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The rain started {{GAP}} the football match. They had to stop the game",
+                "options": ["before", "after", "during", "for"],
+                "solution": "during"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "He goes {{GAP}} nightclubs every night",
+                "options": ["to", "across", "down", "towards"],
+                "solution": "to"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "You must walk {{GAP}} the bridge",
+                "options": ["into", "across", "down", "along"],
+                "solution": "across"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Walk {{GAP}} the street and turn left",
+                "options": ["around", "onto", "down", "across"],
+                "solution": "down"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "That woman going {{GAP}} the supermarket is my mother",
+                "options": ["into", "onto", "across", "off"],
+                "solution": "into"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Sally is talking {{GAP}} Michael",
+                "options": ["to", "off", "through", "up"],
+                "solution": "to"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "New York is the largest city {{GAP}} the United States",
+                "options": ["on", "at", "into", "in"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The train is {{GAP}} the station",
+                "options": ["on", "at", "to", "by"],
+                "solution": "at"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "Her birthday is {{GAP}} the 1st of January",
+                "options": ["in", "on", "at", "{{-}}"],
+                "solution": "on"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "We will arrive {{GAP}} 15 minutes",
+                "options": ["at", "to", "on", "in"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The shop is {{GAP}} the bank and the supermarket",
+                "options": ["on", "between", "at", "behind"],
+                "solution": "between"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The page number is {{GAP}} the top of the page",
+                "options": ["above", "on", "at", "in"],
+                "solution": "at"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "They lived in China {{GAP}} three years",
+                "options": ["for", "during", "in", "since"],
+                "solution": "for"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "I will see you {{GAP}} the morning",
+                "options": ["in", "on", "for", "at"],
+                "solution": "in"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "What did Jenny say {{GAP}}?",
+                "options": ["towards you", "by you", "to you", "you"],
+                "solution": "to you"
+            },
+            {
+                "writeable": false,
+                "sortable": false,
+                "statement": "The dog jumped {{GAP}} the wall",
+                "options": ["across", "in", "through", "over"],
+                "solution": "over"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": [
+            "Complete the sentence with the correct preposition",
+            "Valid options: {{MARK}}in{{/MARK}} {{MARK}}at{{/MARK}} {{MARK}}on{{/MARK}}"
+        ],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We leave for Paris {{GAP}} Monday",
+                "options": [],
+                "solution": "on"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "My phone is not {{GAP}} my bag",
+                "options": [],
+                "solution": "in"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He was born {{GAP}} 1990",
+                "options": [],
+                "solution": "in"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Please sign {{GAP}} the bottom of this page",
+                "options": [],
+                "solution": "at"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The conference starts {{GAP}} January 12th",
+                "options": [],
+                "solution": "on"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": [
+            "Complete the sentence with the correct preposition of place",
+            "Valid options: {{MARK}}next to{{/MARK}} {{MARK}}by{{/MARK}} {{MARK}}beside{{/MARK}} {{MARK}}between{{/MARK}} {{MARK}}behind{{/MARK}} {{MARK}}in front of{{/MARK}} {{MARK}}opposite{{/MARK}} {{MARK}}under{{/MARK}} {{MARK}}above{{/MARK}} {{MARK}}below{{/MARK}}"
+        ],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "Come and sit {{GAP}} me",
+                "options": [],
+                "solution": ["next to", "by", "beside"]
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I am sitting at the table. My feet are {{GAP}} the table",
+                "options": [],
+                "solution": ["under", "below"]
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "There is a painting on the wall {{GAP}} the sofa",
+                "options": [],
+                "solution": "above"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "[Jim, Susie, John] Susie is {{GAP}} Jim and John",
+                "options": [],
+                "solution": "between"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We are having a conversation face to face. We are standing {{GAP}} each other",
+                "options": [],
+                "solution": "opposite"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": [
+            "Complete the sentence with the correct preposition of time",
+            "Valid options: {{MARK}}before{{/MARK}} {{MARK}}after{{/MARK}} {{MARK}}during{{/MARK}} {{MARK}}for{{/MARK}}"
+        ],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "The film ends at 6 o'clock. I will see you at 6:30. I will see you {{GAP}} the film",
+                "options": [],
+                "solution": "after"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He lived in that house {{GAP}} 20 years",
+                "options": [],
+                "solution": "for"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "You need to brush your teeth {{GAP}} going to bed",
+                "options": [],
+                "solution": "before"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We eat chocolate cake {{GAP}} dinner",
+                "options": [],
+                "solution": "after"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "They traveled {{GAP}} 6 weeks",
+                "options": [],
+                "solution": "for"
+            }
+        ]
+    },
+    {
+        "title": "Gapped sentence",
+        "statement": [
+            "Complete the sentence with the correct preposition of movement",
+            "Valid options: {{MARK}}to{{/MARK}} {{MARK}}across{{/MARK}} {{MARK}}along{{/MARK}} {{MARK}}down{{/MARK}} {{MARK}}into{{/MARK}} {{MARK}}off{{/MARK}} {{MARK}}onto{{/MARK}} {{MARK}}over{{/MARK}} {{MARK}}past{{/MARK}} {{MARK}}through{{/MARK}} {{MARK}}up{{/MARK}}"
+        ],
+        "cam_reading": 0,
+        "cam_UoE": 0,
+        "cam_writing": null,
+        "cam_speaking": 0,
+        "questions": [
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "We drove {{GAP}} the tunnel",
+                "options": [],
+                "solution": "through"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "It's fun to ride my bike {{GAP}} the hill",
+                "options": [],
+                "solution": "down"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "He fell {{GAP}} his chair",
+                "options": [],
+                "solution": "off"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I go {{GAP}} school at 9 o'clock",
+                "options": [],
+                "solution": "to"
+            },
+            {
+                "writeable": true,
+                "sortable": false,
+                "statement": "I love to walk {{GAP}} the sea",
+                "options": [],
+                "solution": "along"
+            }
+        ]
+    }
+]
